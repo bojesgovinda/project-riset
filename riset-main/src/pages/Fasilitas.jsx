@@ -1,7 +1,7 @@
 
-import Navbar from "../components/Navbar"
-import Footer from "../components/Footer"
-import { Link } from "react-router-dom"
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import { Link } from "react-router-dom";
 
 const facilities = [
   {
@@ -76,17 +76,17 @@ const facilities = [
     description:
       "Area konservasi yang mendukung pelestarian lingkungan, keanekaragaman hayati, dan pembelajaran mengenai alam.",
   },
-]
+];
 
 function Fasilitas() {
   return (
-    <main className="min-h-screen bg-[#F3F5EC]">
+    <main className="min-h-screen bg-background">
       <Navbar />
 
       {/* HERO SECTION */}
-      <section className="mx-auto w-full max-w-[1440px] px-6 pb-12 pt-3 lg:px-16 lg:pt-5">
-        <div className="overflow-hidden rounded-2xl bg-[#103F32] p-6 md:p-10 lg:p-12">
-          <p className="mb-5 text-xs font-bold tracking-[0.2em] text-[#D2F65C]">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-16 pt-0 lg:px-16">
+        <div className="overflow-hidden rounded-2xl bg-primary p-6 md:p-10 lg:p-12">
+          <p className="mb-5 text-xs font-bold tracking-[0.2em] text-accent">
             AL AMIN SCIENCE TECHNO PARK
           </p>
 
@@ -94,7 +94,7 @@ function Fasilitas() {
             Fasilitas untuk menjelajahi, belajar, dan bertumbuh.
           </h1>
 
-          <p className="mt-5 max-w-2xl text-sm leading-relaxed text-[#D0DED6] md:text-base">
+          <p className="mt-5 max-w-2xl text-sm leading-relaxed text-white/75 md:text-base">
             Kenali berbagai fasilitas yang tersedia di AL AMIN Science
             Techno Park. Setiap area dirancang untuk menghadirkan
             pengalaman eksplorasi, edukasi, rekreasi, dan interaksi
@@ -103,7 +103,7 @@ function Fasilitas() {
 
           <Link
             to="/peta-kawasan"
-            className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#D2F65C] px-6 py-3 text-sm font-bold text-[#103F32] transition hover:bg-white"
+            className="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-bold text-primary transition duration-200 hover:-translate-y-0.5 hover:bg-[#D5B985]"
           >
             Jelajahi Peta Kawasan
             <span>↗</span>
@@ -116,16 +116,16 @@ function Fasilitas() {
         {/* SECTION HEADER */}
         <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
-            <p className="mb-3 text-xs font-bold tracking-[0.2em] text-[#8BAF37]">
+            <p className="mb-3 text-xs font-bold tracking-[0.2em] text-accent">
               DISCOVER OUR FACILITIES
             </p>
 
-            <h2 className="text-3xl font-bold text-[#103F32] md:text-4xl">
+            <h2 className="text-3xl font-bold text-primary md:text-4xl">
               Jelajahi Fasilitas
             </h2>
           </div>
 
-          <p className="max-w-md text-sm leading-relaxed text-[#536C60]">
+          <p className="max-w-md text-sm leading-relaxed text-muted">
             Temukan berbagai area dan fasilitas yang dapat menjadi
             bagian dari pengalaman petualangan Anda.
           </p>
@@ -136,34 +136,35 @@ function Fasilitas() {
           {facilities.map((facility) => (
             <article
               key={facility.number}
-              className="group overflow-hidden rounded-2xl border border-[#E1E7DB] bg-white transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+              className="group overflow-hidden rounded-2xl border border-border bg-surface transition duration-300 hover:-translate-y-1 hover:shadow-lg"
             >
               {/* FACILITY IMAGE */}
-              <div className="relative h-56 overflow-hidden bg-[#DDE5D8]">
+              <div className="relative h-56 overflow-hidden bg-background">
                 <img
                   src={facility.image}
                   alt={facility.name}
+                  loading="lazy"
                   className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
 
                 {/* CATEGORY */}
-                <div className="absolute left-4 top-4 rounded-full bg-[#D2F65C] px-4 py-2 text-xs font-bold text-[#103F32]">
+                <div className="absolute left-4 top-4 rounded-full bg-accent px-4 py-2 text-xs font-bold text-primary">
                   {facility.category}
                 </div>
 
                 {/* NUMBER */}
-                <div className="absolute bottom-4 right-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#103F32] text-sm font-bold text-white">
+                <div className="absolute bottom-4 right-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">
                   {facility.number}
                 </div>
               </div>
 
               {/* FACILITY CONTENT */}
               <div className="p-6">
-                <h3 className="text-xl font-bold text-[#103F32]">
+                <h3 className="text-xl font-bold text-primary">
                   {facility.name}
                 </h3>
 
-                <p className="mt-3 text-sm leading-relaxed text-[#536C60]">
+                <p className="mt-3 text-sm leading-relaxed text-muted">
                   {facility.description}
                 </p>
               </div>
@@ -174,7 +175,7 @@ function Fasilitas() {
 
       <Footer />
     </main>
-  )
+  );
 }
 
-export default Fasilitas
+export default Fasilitas;

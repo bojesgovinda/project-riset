@@ -50,26 +50,30 @@ Setiap zona memiliki fungsi dan daya tarik tersendiri yang dapat dijelajahi oleh
 
 function DetailBerita() {
   const { id } = useParams();
-
   const berita = news.find((item) => item.id === id);
 
   if (!berita) {
     return (
-      <main className="min-h-screen bg-[#F3F5EC]">
+      <main className="min-h-screen bg-background">
         <Navbar />
 
-        <section className="mx-auto max-w-5xl px-6 py-24 text-center">
-          <h1 className="text-3xl font-bold text-[#103F32]">
+        <section className="mx-auto flex min-h-[65vh] max-w-5xl flex-col items-center justify-center px-6 text-center">
+          <span className="mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-2xl text-primary">
+            !
+          </span>
+
+          <h1 className="text-3xl font-bold text-primary">
             Berita Tidak Ditemukan
           </h1>
 
-          <p className="mt-4 text-[#536C60]">
-            Maaf, berita yang kamu cari tidak tersedia.
+          <p className="mt-4 max-w-md leading-7 text-muted">
+            Maaf, berita yang kamu cari tidak tersedia atau mungkin sudah
+            dipindahkan.
           </p>
 
           <Link
             to="/berita-kontak"
-            className="mt-8 inline-flex rounded-full bg-[#103F32] px-7 py-3 font-bold text-white transition hover:bg-[#24483B]"
+            className="mt-8 inline-flex rounded-full bg-primary px-7 py-3 font-bold text-white transition hover:bg-primary/90"
           >
             Kembali ke Berita
           </Link>
@@ -81,59 +85,154 @@ function DetailBerita() {
   }
 
   return (
-    <main className="min-h-screen bg-[#F3F5EC]">
+    <main className="min-h-screen bg-background">
       <Navbar />
 
-      <section className="mx-auto w-full max-w-[1100px] px-6 pb-20 pt-8 lg:px-16 lg:pt-12">
-        {/* TOMBOL KEMBALI */}
-        <Link
-          to="/berita-kontak"
-          className="mb-8 inline-flex items-center gap-2 font-bold text-[#536C60] transition hover:text-[#8BAF37]"
-        >
-          <span>←</span>
-          Kembali ke Berita
-        </Link>
+      {/* KONTEN ARTIKEL */}
+      <section className="mx-auto w-full max-w-[1200px] px-5 pb-20 pt-8 md:px-8 lg:px-12 lg:pt-12">
 
-        {/* DETAIL BERITA */}
-        <article>
-          <div className="mb-5 flex flex-wrap items-center gap-3">
-            <span className="rounded-full bg-[#E5EDCE] px-4 py-2 text-xs font-bold tracking-wider text-[#536C60]">
+        {/* BREADCRUMB */}
+        <div className="mb-10 flex flex-wrap items-center gap-2 text-sm text-muted">
+          <Link
+            to="/"
+            className="transition hover:text-primary"
+          >
+            Beranda
+          </Link>
+
+          <span>/</span>
+
+          <Link
+            to="/berita-kontak"
+            className="transition hover:text-primary"
+          >
+            Berita
+          </Link>
+
+          <span>/</span>
+
+          <span className="font-semibold text-primary">
+            Detail Berita
+          </span>
+        </div>
+
+        {/* HEADER ARTIKEL */}
+        <header className="mx-auto mb-10 max-w-4xl text-center">
+          <div className="mb-6 flex flex-wrap items-center justify-center gap-3">
+            <span className="rounded-full bg-accent/20 px-4 py-2 text-xs font-bold tracking-widest text-primary">
               {berita.category}
             </span>
 
-            <span className="text-sm text-[#849187]">
+            <span className="text-sm text-muted">
               {berita.date}
             </span>
           </div>
 
-          <h1 className="max-w-4xl text-3xl font-bold leading-tight text-[#103F32] md:text-5xl">
+          <h1 className="text-3xl font-bold leading-tight tracking-tight text-primary md:text-5xl lg:text-[52px]">
             {berita.title}
           </h1>
 
-          <p className="mt-5 max-w-3xl text-base leading-8 text-[#536C60]">
+          <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-muted md:text-lg">
             {berita.description}
           </p>
 
+          <div className="mx-auto mt-8 h-1 w-16 rounded-full bg-accent" />
+        </header>
+
+        {/* GAMBAR UTAMA */}
+        <div className="relative mb-12 overflow-hidden rounded-2xl bg-border shadow-sm md:rounded-3xl">
           <img
             src={berita.image}
             alt={berita.title}
-            className="mt-10 h-[260px] w-full rounded-2xl object-cover md:h-[480px]"
+            className="h-[260px] w-full object-cover md:h-[460px] lg:h-[520px]"
           />
+        </div>
 
-          <div className="mx-auto mt-10 max-w-3xl">
-            <div className="whitespace-pre-line text-base leading-8 text-[#24483B] md:text-lg">
+        {/* ISI DAN SIDEBAR */}
+        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-16">
+
+          {/* ISI BERITA */}
+          <article className="min-w-0">
+            <div className="mb-7 border-b border-border pb-5">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent">
+                Artikel
+              </p>
+
+              <h2 className="mt-2 text-xl font-bold text-primary">
+                Informasi Kawasan
+              </h2>
+            </div>
+
+            <div className="whitespace-pre-line text-base leading-8 text-text md:text-lg md:leading-9">
               {berita.content.trim()}
             </div>
-          </div>
-        </article>
 
-        {/* TOMBOL KEMBALI BAWAH */}
-        <div className="mt-14 border-t border-[#DCE4D6] pt-8">
+            {/* PENUTUP ARTIKEL */}
+            <div className="mt-12 rounded-2xl border border-border bg-surface p-6 md:p-8">
+              <p className="text-sm font-bold uppercase tracking-wider text-accent">
+                Jelajahi Lebih Lanjut
+              </p>
+
+              <h3 className="mt-3 text-xl font-bold text-primary">
+                Kenali AL AMIN Science Techno Park
+              </h3>
+
+              <p className="mt-3 text-sm leading-7 text-muted">
+                Temukan informasi mengenai kawasan, fasilitas, dan
+                potensi yang tersedia di AL AMIN Science Techno Park.
+              </p>
+
+              <Link
+                to="/peta-kawasan"
+                className="mt-5 inline-flex items-center gap-2 font-bold text-primary transition hover:text-accent"
+              >
+                Jelajahi Peta Kawasan
+                <span>→</span>
+              </Link>
+            </div>
+          </article>
+
+          {/* SIDEBAR */}
+          <aside className="h-fit rounded-2xl border border-border bg-surface p-6 lg:sticky lg:top-28">
+            <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-lg font-bold text-white">
+              A
+            </div>
+
+            <h3 className="text-lg font-bold text-primary">
+              AL AMIN Science Techno Park
+            </h3>
+
+            <p className="mt-3 text-sm leading-7 text-muted">
+              Media informasi dan pengenalan kawasan Science Techno Park
+              Al-Amin.
+            </p>
+
+            <div className="my-6 h-px bg-border" />
+
+            <p className="text-xs font-bold uppercase tracking-wider text-muted">
+              Baca Artikel Lainnya
+            </p>
+
+            <Link
+              to="/berita-kontak"
+              className="mt-4 flex items-center justify-between rounded-xl bg-background px-4 py-3 text-sm font-bold text-primary transition hover:bg-primary hover:text-white"
+            >
+              Semua Berita
+              <span>→</span>
+            </Link>
+          </aside>
+        </div>
+
+        {/* NAVIGASI BAWAH */}
+        <div className="mx-auto mt-16 max-w-5xl border-t border-border pt-8">
           <Link
             to="/berita-kontak"
-            className="inline-flex items-center gap-2 rounded-full bg-[#103F32] px-7 py-3 font-bold text-white transition hover:bg-[#24483B]"
+            className="inline-flex items-center gap-3 font-bold text-primary transition hover:text-accent"
           >
-            ← Lihat Berita Lainnya
+            <span className="flex h-10 w-10 items-center justify-center rounded-full border border-border transition hover:border-accent">
+              ←
+            </span>
+            Kembali ke Daftar Berita
           </Link>
         </div>
       </section>

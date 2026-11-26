@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -7,7 +8,7 @@ const zones = [
     id: 1,
     name: "Sport Center & Rusun",
     category: "Olahraga dan Hunian",
-    image: "images/kawasan/zona-01.jpg",
+    image: "/images/kawasan/zona-01.jpg",
     description:
       "Zona sport center dan rumah susun merupakan area yang dirancang untuk mendukung aktivitas olahraga, kegiatan bersama, serta fasilitas hunian di lingkungan kawasan AL AMIN Science Techno Park.",
   },
@@ -92,40 +93,42 @@ function PetaKawasan() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-[#F3F5EC]">
+    <main className="flex min-h-screen flex-col bg-background">
       <Navbar />
 
       {/* HERO SLIDER */}
-      <section className="mx-auto max-w-[1440px] px-4 pt-3 lg:px-16 lg:pt-5">
-        <div className="relative h-[280px] overflow-hidden rounded-2xl bg-[#103F32] md:h-[350px] lg:h-[400px]">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pb-16 pt-0 lg:px-16">
+        <div className="relative h-[280px] overflow-hidden rounded-2xl bg-primary md:h-[350px] lg:h-[400px]">
+
           {/* FOTO SLIDE */}
           <img
             key={activeZone.id}
             src={activeZone.image}
             alt={activeZone.name}
-            className="absolute inset-0 h-full w-full object-cover transition-opacity duration-700"
+            className="absolute inset-0 h-full w-full object-cover"
           />
 
           {/* OVERLAY */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#103F32]/90 via-[#103F32]/50 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/65 to-transparent" />
 
           {/* HERO TEXT */}
           <div className="relative z-10 flex h-full max-w-3xl flex-col justify-center px-6 md:px-10 lg:px-12">
-            
-            <h1 className="mt-4 text-3xl font-extrabold leading-tight text-white md:text-4xl lg:text-5xl">
-              Area Kawasan
+            <p className="text-xs font-bold tracking-[0.2em] text-accent">
+              SCIENCE TECHNO PARK AL-AMIN
+            </p>
+
+            <h1 className="mt-5 text-3xl font-bold leading-tight text-white md:text-4xl lg:text-5xl">
+              Mengenal Lebih Dekat
               <br />
-              Science Techno
+              Kawasan Al-Amin
               <br />
-              Park Al-Amin
+              Techno Park
             </h1>
 
             <p className="mt-5 max-w-lg text-sm leading-7 text-white/80 md:text-base">
-              Mari jelajahi setiap sudut area kami, sembilan zona dengan beragam pengalaman
-              menarik.
+              Mari jelajahi setiap sudut area kami, sembilan zona dengan
+              beragam pengalaman menarik.
             </p>
-
-
           </div>
 
           {/* SLIDE INDICATOR */}
@@ -135,9 +138,12 @@ function PetaKawasan() {
                 key={zone.id}
                 type="button"
                 aria-label={`Tampilkan slide ${index + 1}`}
+                aria-pressed={activeIndex === index}
                 onClick={() => setActiveIndex(index)}
                 className={`h-1.5 rounded-full transition-all duration-300 ${
-                  activeIndex === index ? "w-10 bg-[#C8F45A]" : "w-5 bg-white/50 hover:bg-white"
+                  activeIndex === index
+                    ? "w-10 bg-accent"
+                    : "w-5 bg-white/50 hover:bg-white"
                 }`}
               />
             ))}
@@ -151,26 +157,38 @@ function PetaKawasan() {
       </section>
 
       {/* ZONE EXPLORATION */}
-      <section id="jelajahi-zona" className="mx-auto max-w-[1440px] px-4 py-16 lg:px-16 lg:py-20">
+      <section
+        id="jelajahi-zona"
+        className="mx-auto w-full max-w-[1440px] px-4 py-16 lg:px-16 lg:py-20"
+      >
         <div className="mb-10">
-          <p className="text-xs font-bold tracking-[3px] text-[#91B53D]">EXPLORE OUR AREA</p>
+          <p className="text-xs font-bold tracking-[3px] text-accent">
+            EXPLORE OUR AREA
+          </p>
 
-          <h2 className="mt-3 text-3xl font-extrabold text-[#103F32] md:text-4xl">Peta Kawasan</h2>
+          <h2 className="mt-3 text-3xl font-bold text-primary md:text-4xl">
+            Peta Kawasan
+          </h2>
 
-          <p className="mt-4 max-w-2xl text-sm leading-7 text-[#536C60]">
-            Pilih zona kawasan untuk mengenal fasilitas, aktivitas, serta berbagai pengalaman yang tersedia di AL AMIN
-            Science Techno Park.
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-muted">
+            Pilih zona kawasan untuk mengenal fasilitas, aktivitas, serta
+            berbagai pengalaman yang tersedia di AL AMIN Science Techno Park.
           </p>
         </div>
 
         {/* LEFT LIST & RIGHT DETAIL */}
         <div className="grid items-start gap-8 lg:grid-cols-[0.85fr_1.5fr]">
-          {/* LEFT: ZONE BUTTON LIST */}
-          <div className="rounded-2xl border border-[#E0E7D8] bg-white p-5 md:p-7">
-            <div className="mb-5 flex items-center justify-between">
-              <h3 className="text-lg font-bold text-[#103F32]">Daftar Zona</h3>
 
-              <span className="rounded-full bg-[#E5EED5] px-3 py-2 text-xs font-bold text-[#536C60]">09 ZONA</span>
+          {/* LEFT: ZONE BUTTON LIST */}
+          <div className="rounded-2xl border border-border bg-surface p-5 md:p-7">
+            <div className="mb-5 flex items-center justify-between">
+              <h3 className="text-lg font-bold text-primary">
+                Daftar Zona
+              </h3>
+
+              <span className="rounded-full bg-background px-3 py-2 text-xs font-bold text-muted">
+                09 ZONA
+              </span>
             </div>
 
             <div className="flex flex-col gap-3">
@@ -185,13 +203,15 @@ function PetaKawasan() {
                     aria-pressed={isActive}
                     className={`group flex w-full items-center gap-4 rounded-xl border p-4 text-left transition-all duration-300 ${
                       isActive
-                        ? "border-[#103F32] bg-[#103F32] shadow-md"
-                        : "border-[#E5EBDD] bg-[#F8FAF5] hover:border-[#91B53D] hover:bg-[#EDF3E5]"
+                        ? "border-primary bg-primary shadow-md"
+                        : "border-border bg-background hover:border-accent"
                     }`}
                   >
                     <span
                       className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-sm font-bold ${
-                        isActive ? "bg-[#C8F45A] text-[#103F32]" : "bg-[#E5EED5] text-[#536C60]"
+                        isActive
+                          ? "bg-accent text-primary"
+                          : "bg-white text-muted"
                       }`}
                     >
                       {String(zone.id).padStart(2, "0")}
@@ -199,19 +219,27 @@ function PetaKawasan() {
 
                     <span className="min-w-0 flex-1">
                       <span
-                        className={`block text-sm font-bold leading-5 ${isActive ? "text-white" : "text-[#103F32]"}`}
+                        className={`block text-sm font-bold leading-5 ${
+                          isActive ? "text-white" : "text-primary"
+                        }`}
                       >
                         {zone.name}
                       </span>
 
-                      <span className={`mt-1 block text-[10px] ${isActive ? "text-white/60" : "text-[#829184]"}`}>
+                      <span
+                        className={`mt-1 block text-[10px] ${
+                          isActive ? "text-white/65" : "text-muted"
+                        }`}
+                      >
                         {zone.category}
                       </span>
                     </span>
 
                     <span
                       className={`text-lg transition-transform ${
-                        isActive ? "translate-x-1 text-[#C8F45A]" : "text-[#91B53D] group-hover:translate-x-1"
+                        isActive
+                          ? "translate-x-1 text-accent"
+                          : "text-muted group-hover:translate-x-1"
                       }`}
                     >
                       →
@@ -223,13 +251,20 @@ function PetaKawasan() {
           </div>
 
           {/* RIGHT: ZONE DETAIL */}
-          <div key={activeZone.id} className="overflow-hidden rounded-2xl border border-[#E0E7D8] bg-white">
+          <div
+            key={activeZone.id}
+            className="overflow-hidden rounded-2xl border border-border bg-surface"
+          >
             {/* ZONE IMAGE */}
-            <div className="relative h-[280px] overflow-hidden bg-[#DCE6D3] md:h-[400px]">
-              <img src={activeZone.image} alt={activeZone.name} className="h-full w-full object-cover" />
+            <div className="relative h-[280px] overflow-hidden bg-background md:h-[400px]">
+              <img
+                src={activeZone.image}
+                alt={activeZone.name}
+                className="h-full w-full object-cover"
+              />
 
               <div className="absolute left-5 top-5">
-                <span className="rounded-full bg-[#C8F45A] px-4 py-2 text-xs font-bold text-[#103F32]">
+                <span className="rounded-full bg-accent px-4 py-2 text-xs font-bold text-primary">
                   ZONA {String(activeZone.id).padStart(2, "0")}
                 </span>
               </div>
@@ -237,30 +272,42 @@ function PetaKawasan() {
 
             {/* ZONE INFORMATION */}
             <div className="p-6 md:p-10">
-              <p className="text-xs font-bold tracking-[2px] text-[#91B53D]">{activeZone.category}</p>
+              <p className="text-xs font-bold tracking-[2px] text-accent">
+                {activeZone.category}
+              </p>
 
-              <h3 className="mt-3 text-2xl font-extrabold text-[#103F32] md:text-3xl">{activeZone.name}</h3>
+              <h3 className="mt-3 text-2xl font-bold text-primary md:text-3xl">
+                {activeZone.name}
+              </h3>
 
-              <p className="mt-5 text-sm leading-8 text-[#536C60] md:text-base">{activeZone.description}</p>
+              <p className="mt-5 text-sm leading-8 text-muted md:text-base">
+                {activeZone.description}
+              </p>
 
               {/* DETAIL NAVIGATION */}
-              <div className="mt-8 flex items-center justify-between border-t border-[#E5EBDD] pt-6">
+              <div className="mt-8 flex items-center justify-between border-t border-border pt-6">
                 <button
                   type="button"
-                  onClick={() => setActiveIndex((activeIndex - 1 + zones.length) % zones.length)}
-                  className="rounded-full border border-[#DDE5D6] px-5 py-3 text-xs font-bold text-[#103F32] transition hover:bg-[#EDF3E5]"
+                  onClick={() =>
+                    setActiveIndex(
+                      (activeIndex - 1 + zones.length) % zones.length
+                    )
+                  }
+                  className="rounded-full border border-border px-5 py-3 text-xs font-bold text-primary transition hover:bg-background"
                 >
                   ← Sebelumnya
                 </button>
 
-                <span className="text-xs font-bold text-[#829184]">
+                <span className="text-xs font-bold text-muted">
                   {String(activeIndex + 1).padStart(2, "0")} / 09
                 </span>
 
                 <button
                   type="button"
-                  onClick={() => setActiveIndex((activeIndex + 1) % zones.length)}
-                  className="rounded-full bg-[#103F32] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#24483B]"
+                  onClick={() =>
+                    setActiveIndex((activeIndex + 1) % zones.length)
+                  }
+                  className="rounded-full bg-primary px-5 py-3 text-xs font-bold text-white transition hover:bg-primary/90"
                 >
                   Selanjutnya →
                 </button>
