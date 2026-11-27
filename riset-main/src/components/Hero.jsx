@@ -5,48 +5,72 @@ function Hero() {
   return (
     <section
       id="beranda"
-      className="mx-auto max-w-[1440px] px-4 lg:px-6"
+      className="mx-auto w-full max-w-[1440px] px-4 lg:px-6"
     >
-      <div className="relative flex min-h-[480px] flex-col overflow-hidden rounded-2xl bg-primary lg:min-h-[510px] lg:flex-row lg:items-center">
+      <div className="relative isolate overflow-hidden rounded-2xl bg-primary">
 
-        {/* KONTEN KIRI */}
-        <div className="relative z-10 w-full px-7 pb-6 pt-14 sm:px-10 lg:w-[55%] lg:px-16 lg:py-16">
+        {/* DEKORASI BACKGROUND */}
+        <div className="pointer-events-none absolute -right-24 -top-32 h-[380px] w-[380px] rounded-full border border-white/10" />
+        <div className="pointer-events-none absolute -right-10 -top-16 h-[260px] w-[260px] rounded-full border border-white/10" />
 
-          <span className="mb-5 inline-block text-xs font-bold uppercase tracking-[0.2em] text-accent">
-            Science Techno Park Al-Amin
-          </span>
+        <div className="relative grid grid-cols-1 items-center lg:h-[440px] lg:grid-cols-2">
 
-          <h1 className="max-w-[530px] text-4xl font-bold leading-[1.2] text-white md:text-5xl lg:text-[48px]">
-            Jelajahi Al-Amin
-            <br />
-            Techno Park
-            <br />
-            
-          </h1>
+          {/* KONTEN KIRI */}
+          <div className="relative z-10 px-7 pb-5 pt-8 sm:px-10 lg:px-12 lg:py-6">
 
-          <p className="mt-6 max-w-[420px] text-sm leading-relaxed text-white/75 md:text-base">
-            Kenali kawasan, temukan berbagai potensi, dan jelajahi lingkungan Science Techno Park Al-Amin melalui pengalaman virtual berbasis Roblox.
-          </p>
+            <p className="mb-5 text-xs font-bold uppercase tracking-[0.18em] text-accent">
+              AL-AMIN SCIENCE TECHNO PARK
+            </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-4">
-            <a
-              href="#peta"
-              className="rounded-lg bg-accent px-6 py-3.5 text-sm font-bold text-primary transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#D5B985]"
-            >
-              Jelajahi Kawasan
-            </a>
+            <h1 className="max-w-[540px] text-3xl font-bold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[44px]">
+  Jelajahi AL AMIN
+  <br />
+  Science Techno Park
+</h1>
+
+            <p className="mt-5 max-w-[460px] text-sm leading-7 text-white/70">
+              Kenali kawasan, temukan berbagai potensi, dan jelajahi
+              lingkungan Science Techno Park Al-Amin melalui pengalaman
+              virtual berbasis Roblox.
+            </p>
+
+
+<div className="mt-5 flex flex-wrap items-center gap-3">
+  {/* TOMBOL UTAMA: VIRTUAL TOUR */}
+  <a
+    href="#kunjungan"
+    className="inline-flex items-center gap-3 rounded-lg bg-accent px-7 py-3.5 text-sm font-bold text-primary transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D5B985]"
+  >
+    <span aria-hidden="true">▶</span>
+    Mulai Virtual Tour
+  </a>
+</div>
+
+
+            {/* INFORMASI PENDUKUNG */}
+            <div className="mt-7 hidden items-center gap-3 border-t border-white/15 pt-5 sm:flex">
+              <span className="h-2 w-2 shrink-0 rounded-full bg-accent" />
+              <p className="text-xs text-white/65">
+                Media informasi dan eksplorasi kawasan secara digital
+              </p>
+            </div>
           </div>
-        </div>
 
-        {/* GAMBAR KANAN */}
-        <div className="relative h-[230px] w-full px-6 pb-6 lg:absolute lg:right-0 lg:top-0 lg:h-full lg:w-[48%] lg:p-8">
-          <img
-            src={heroImage}
-            alt="Ilustrasi kawasan Science Techno Park Al-Amin"
-            className="h-full w-full object-contain"
-          />
-        </div>
+          {/* GAMBAR KANAN */}
+          <div className="relative flex h-[230px] items-center justify-center px-6 pb-7 sm:h-[280px] lg:h-full lg:px-7 lg:py-8">
 
+            <div className="relative h-full max-h-[320px] w-full overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-2 shadow-xl">
+
+              <img
+                src={heroImage}
+                alt="Ilustrasi kawasan Science Techno Park Al-Amin"
+                className="h-full w-full rounded-xl object-contain"
+              />
+
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
   );

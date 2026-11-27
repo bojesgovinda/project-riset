@@ -78,7 +78,7 @@ function Navbar() {
           href="/#kunjungan"
           className="hidden items-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-primary/90 hover:shadow-md lg:inline-flex"
         >
-          Rencanakan Kunjungan
+          Mulai Virtual Tour
         </a>
 
         {/* MOBILE TOGGLE */}
@@ -129,9 +129,9 @@ function Navbar() {
               href="/#kunjungan"
               onClick={() => setMenuOpen(false)}
               tabIndex={menuOpen ? 0 : -1}
-              className="w-fit rounded-full bg-primary px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-primary/90"
+              className="w-fit rounded-full bg-primary px-5 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-primary/90"
             >
-              Rencanakan Kunjungan
+              Mulai Virtual Tour
             </a>
           </div>
         </div>
