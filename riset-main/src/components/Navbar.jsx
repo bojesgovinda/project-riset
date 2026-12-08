@@ -15,7 +15,7 @@ function Navbar() {
 
   function renderMenu(menu) {
     const baseClass =
-  "group relative w-fit pb-2 text-sm font-bold text-primary transition-colors duration-200 hover:text-accent after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:bg-accent after:transition-transform after:duration-300 after:content-['']";
+      "group relative w-fit pb-2 text-sm lg:text-base font-bold text-primary transition-colors duration-200 hover:text-accent after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-left after:bg-accent after:transition-transform after:duration-300 after:content-['']";
 
     if (menu.type === "section") {
       return (
@@ -52,7 +52,6 @@ function Navbar() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background shadow-sm">
       <nav className="mx-auto flex min-h-[84px] max-w-[1440px] items-center justify-between px-6 lg:px-16">
-
         {/* LOGO */}
         <Link to="/" className="flex shrink-0 items-center gap-3">
           <img

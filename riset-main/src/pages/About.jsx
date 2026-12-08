@@ -2,116 +2,332 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
+const values = [
+  {
+    number: "01",
+    title: "Eksplorasi",
+    description:
+      "Mendorong rasa ingin tahu melalui pengalaman menjelajahi kawasan dan mengenal berbagai potensi alam.",
+  },
+  {
+    number: "02",
+    title: "Edukasi",
+    description:
+      "Menghadirkan pengalaman belajar sains, teknologi, dan alam melalui kegiatan yang menarik dan interaktif.",
+  },
+  {
+    number: "03",
+    title: "Konservasi",
+    description:
+      "Menumbuhkan kesadaran akan pentingnya menjaga kelestarian alam dan lingkungan.",
+  },
+];
+
+const missions = [
+  "Mengembangkan ekosistem inovasi yang kolaboratif dan berkelanjutan.",
+  "Mendukung riset dan teknologi untuk menjawab tantangan masa depan.",
+  "Meningkatkan kualitas pendidikan dan kewirausahaan berbasis teknologi.",
+  "Mendorong kemitraan strategis dengan berbagai pihak.",
+];
+
 function About() {
   return (
-    <main className="min-h-screen bg-background flex flex-col">
+    <main className="min-h-screen bg-background">
       <Navbar />
 
-      {/* HERO TENTANG KAMI */}
-      <section className="mx-auto w-full max-w-[1440px] px-6 pb-16 pt-0 lg:px-16">
-        <div className="rounded-2xl bg-primary p-7 md:p-12 lg:p-16">
-          <p className="mb-6 text-xs font-bold tracking-[0.2em] text-accent">
-            MENGENAL AL AMIN
-          </p>
+      {/* HERO */}
+      <section className="mx-auto w-full max-w-[1440px] px-6 pt-3 pb-14 lg:px-16">
+        <div className="relative overflow-hidden rounded-2xl bg-primary px-7 py-14 md:px-12 md:py-20 lg:px-16">
+          {/* DEKORASI */}
+          <div className="pointer-events-none absolute -right-20 -top-28 h-80 w-80 rounded-full border border-white/10" />
+          <div className="pointer-events-none absolute -right-5 -top-12 h-56 w-56 rounded-full border border-white/10" />
 
-          <h1 className="max-w-3xl text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-            Mengenal lebih dekat dunia sains dan alam.
-          </h1>
+          <div className="relative z-10 max-w-3xl">
+            <p className="mb-5 text-xs font-bold tracking-[0.2em] text-accent sm:text-sm">
+              MENGENAL AL-AMIN
+            </p>
 
-          <p className="mt-7 max-w-2xl text-sm leading-relaxed text-white/75 md:text-base">
-            AL AMIN Science Techno Park merupakan ruang untuk mengenal sains,
-            menjelajahi alam, dan mendapatkan pengalaman belajar yang menarik.
-          </p>
+            <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
+              Discover the Word of Modern Livestock 
+            </h1>
+
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/75 md:text-lg">
+              Mengenal lebih dekat kawasan peternakan modern melalui
+              visualisai digital yang informatif dan interaktif 
+            </p>
+          </div>
         </div>
       </section>
 
-      {/* TENTANG AL AMIN */}
-      <section className="mx-auto w-full max-w-[1440px] px-6 pb-20 lg:px-16">
-        <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+      {/* TENTANG AL-AMIN */}
+      <section className="mx-auto w-full max-w-[1440px] px-6 py-12 lg:px-16 lg:py-16">
+        <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-2 lg:gap-16">
           <div>
-            <p className="mb-4 text-xs font-bold tracking-widest text-accent">
+            <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent sm:text-sm">
               TENTANG KAMI
             </p>
 
             <h2 className="text-3xl font-bold leading-tight text-primary md:text-4xl">
-              Belajar, bermain, dan terhubung dengan alam.
+              Mengenal Al-Amin Science Techno Park
             </h2>
 
-            <p className="mt-6 text-sm leading-7 text-muted">
-              Halaman ini menjadi tempat untuk mengenal lebih jauh AL AMIN
-              Science Techno Park, konsep kawasan, serta pengalaman yang
-              dapat ditemukan oleh pengunjung.
+            <p className="mt-6 text-base leading-8 text-muted">
+              Al-Amin Science Techno Park merupakan kawasan yang dikembangkan sebagai wadah pengenalan,
+               pengembangan, dan penerapan ilmu pengetahuan serta teknologi melalui berbagai potensi yang 
+               dimilikinya, khususnya dalam bidang peternakan. Kawasan ini menghadirkan lingkungan yang memiliki 
+               nilai edukasi dan potensi pengembangan, mulai dari area peternakan hingga berbagai fasilitas pendukung 
+               yang menjadi bagian dari aktivitas kawasan.
+            </p>
+
+            <p className="mt-4 text-base leading-8 text-muted">
+              Sebagai upaya memperkenalkan kawasan secara lebih luas, pemanfaatan teknologi digital menjadi salah satu pendekatan untuk menghadirkan pengalaman pengenalan yang lebih modern dan menarik. Melalui virtual tour berbasis Roblox, Al-Amin Science Techno Park divisualisasikan dalam bentuk lingkungan tiga dimensi yang memungkinkan pengunjung menjelajahi kawasan, mengenali tata letak area, serta melihat gambaran berbagai fasilitas peternakan secara virtual.
             </p>
           </div>
 
-          <div className="flex min-h-[280px] items-center justify-center rounded-2xl border border-border bg-surface p-8 md:min-h-[350px]">
-            <div className="text-center">
-              <h3 className="text-3xl font-bold text-primary md:text-4xl">
-                AL AMIN
-              </h3>
+          {/* GAMBAR TENTANG AL-AMIN */}
+          <div className="relative min-h-[300px] overflow-hidden rounded-2xl bg-surface md:min-h-[400px]">
+            <img
+              src="/images/tentang-alamin.jpg"
+              alt="Kawasan AL AMIN Science Techno Park"
+              className="absolute inset-0 h-full w-full object-cover"
+              onError={(e) => {
+                e.currentTarget.style.display = "none";
+              }}
+            />
 
-              <p className="mt-3 text-xs tracking-[0.3em] text-muted">
-                SCIENCE TECHNO PARK
-              </p>
-
-              <div className="mx-auto mt-5 h-1 w-12 rounded-full bg-accent" />
+            <div className="absolute inset-0 flex items-center justify-center bg-primary/10">
+              <div className="rounded-xl bg-background/90 px-8 py-6 text-center shadow-lg">
+                <h3 className="text-3xl font-bold text-primary">AL AMIN</h3>
+                <p className="mt-2 text-xs font-semibold tracking-[0.25em] text-muted">
+                  SCIENCE TECHNO PARK
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* NILAI UTAMA */}
-      <section className="mx-auto w-full max-w-[1440px] px-6 pb-20 lg:px-16">
-        <div className="mb-8">
-          <p className="mb-3 text-xs font-bold tracking-widest text-accent">
-            NILAI KAMI
-          </p>
+      {/* VISI DAN MISI */}
+      <section className="bg-[#F0F1EA] py-16 md:py-20">
+        <div className="mx-auto w-full max-w-[1440px] px-6 lg:px-16">
+          <div className="mb-10 max-w-2xl">
+            <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent sm:text-sm">
+              ARAH DAN TUJUAN
+            </p>
 
-          <h2 className="text-3xl font-bold text-primary">
-            Apa yang ingin kami hadirkan?
-          </h2>
-        </div>
+            <h2 className="text-3xl font-bold text-primary md:text-4xl">
+              Visi dan Misi
+            </h2>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
-          {[
-            {
-              number: "01",
-              title: "Eksplorasi",
-              description:
-                "Mendorong rasa ingin tahu melalui pengalaman menjelajahi lingkungan.",
-            },
-            {
-              number: "02",
-              title: "Edukasi",
-              description:
-                "Menghadirkan pengalaman belajar sains dan alam secara menarik.",
-            },
-            {
-              number: "03",
-              title: "Konservasi",
-              description:
-                "Mengenalkan pentingnya menjaga alam dan lingkungan.",
-            },
-          ].map((item) => (
-            <div
-              key={item.number}
-              className="rounded-xl border border-border bg-surface p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
-            >
-              <p className="text-sm font-bold text-accent">
-                {item.number}
-              </p>
+            <p className="mt-4 text-base leading-7 text-muted">
+              Gambaran arah pengembangan AL AMIN Science Techno Park dalam
+              menghadirkan kawasan yang edukatif dan bermanfaat.
+            </p>
+          </div>
 
-              <h3 className="mt-5 text-xl font-bold text-primary">
-                {item.title}
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            {/* VISI */}
+            <div className="rounded-2xl bg-primary p-8 md:p-10">
+              <span className="text-sm font-bold tracking-[0.2em] text-accent">
+                VISI
+              </span>
+
+              <h3 className="mt-5 text-2xl font-bold leading-relaxed text-white md:text-3xl">
+                Menjadi pusat inovasi dan pendidikan unggulan yang berdaya saing global dan berlandaskan bagi kemajuan bangsa.
               </h3>
-
-              <p className="mt-3 text-sm leading-6 text-muted">
-                {item.description}
-              </p>
             </div>
-          ))}
+
+            {/* MISI */}
+            <div className="rounded-2xl border border-border bg-surface p-8 md:p-10">
+              <span className="text-sm font-bold tracking-[0.2em] text-accent">
+                MISI
+              </span>
+
+              <div className="mt-6 space-y-5">
+                {missions.map((mission, index) => (
+                  <div key={index} className="flex gap-4">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-white">
+                      {index + 1}
+                    </span>
+
+                    <p className="text-base leading-7 text-muted">{mission}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </section>
+
+
+
+{/* NILAI KAMI */}
+<section className="mx-auto w-full max-w-[1440px] px-6 py-16 lg:px-16 lg:py-20">
+  {/* JUDUL SECTION */}
+  <div className="mb-10 text-center">
+    <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent sm:text-sm">
+      NILAI KAMI
+    </p>
+
+    <h2 className="text-3xl font-bold text-primary md:text-4xl">
+      Nilai-Nilai Kami
+    </h2>
+  </div>
+
+  {/* GRID NILAI */}
+  <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-6">
+    {/* CARD 1 - INOVATIF */}
+    <div className="rounded-2xl border border-border bg-surface p-7 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:p-8 lg:col-span-2">
+      <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-xl bg-[#1D3557]/10 text-primary">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M9 18h6" />
+          <path d="M10 22h4" />
+          <path d="M15.1 14.5c.6-.5 1.1-1.1 1.5-1.8A6 6 0 1 0 7.4 13c.4.6.9 1.1 1.5 1.5.5.4.9 1 .9 1.5h4.4c0-.6.4-1.1.9-1.5Z" />
+          <path d="M12 2v2" />
+          <path d="m4.9 4.9 1.4 1.4" />
+          <path d="M19.1 4.9 17.7 6.3" />
+        </svg>
+      </div>
+
+      <h3 className="mt-6 text-xl font-bold text-primary md:text-2xl">
+        Inovatif
+      </h3>
+
+      <p className="mt-3 text-base leading-7 text-muted">
+        Mengembangkan ide dan pendekatan baru untuk menciptakan solusi yang
+        kreatif serta memberikan manfaat bagi masyarakat.
+      </p>
+    </div>
+
+    {/* CARD 2 - KOLABORATIF */}
+    <div className="rounded-2xl border border-border bg-surface p-7 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:p-8 lg:col-span-2">
+      <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-xl bg-[#1D3557]/10 text-primary">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+          <circle cx="9" cy="7" r="4" />
+          <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+          <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+        </svg>
+      </div>
+
+      <h3 className="mt-6 text-xl font-bold text-primary md:text-2xl">
+        Kolaboratif
+      </h3>
+
+      <p className="mt-3 text-base leading-7 text-muted">
+        Membangun kerja sama dan sinergi dengan berbagai pihak untuk mencapai
+        tujuan bersama.
+      </p>
+    </div>
+
+    {/* CARD 3 - INTEGRITAS */}
+    <div className="rounded-2xl border border-border bg-surface p-7 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:p-8 lg:col-span-2">
+      <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-xl bg-[#1D3557]/10 text-primary">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
+          <path d="m9 12 2 2 4-4" />
+        </svg>
+      </div>
+
+      <h3 className="mt-6 text-xl font-bold text-primary md:text-2xl">
+        Integritas
+      </h3>
+
+      <p className="mt-3 text-base leading-7 text-muted">
+        Menjunjung tinggi kejujuran, tanggung jawab, dan konsistensi dalam
+        setiap tindakan serta keputusan.
+      </p>
+    </div>
+
+    {/* CARD 4 - BERKELANJUTAN */}
+    <div className="rounded-2xl border border-border bg-surface p-7 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:p-8 lg:col-span-2 lg:col-start-2">
+      <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-xl bg-[#1D3557]/10 text-primary">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M11 20A7 7 0 0 1 4 13c0-5 5-9 16-9 0 11-4 16-9 16Z" />
+          <path d="M8 16c2-2 5-4 9-6" />
+        </svg>
+      </div>
+
+      <h3 className="mt-6 text-xl font-bold text-primary md:text-2xl">
+        Berkelanjutan
+      </h3>
+
+      <p className="mt-3 text-base leading-7 text-muted">
+        Mengutamakan pengembangan yang bertanggung jawab dengan memperhatikan
+        kelestarian lingkungan dan kebutuhan generasi mendatang.
+      </p>
+    </div>
+
+    {/* CARD 5 - UNGGUL */}
+    <div className="rounded-2xl border border-border bg-surface p-7 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:p-8 lg:col-span-2 lg:col-start-4">
+      <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-xl bg-[#1D3557]/10 text-primary">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" />
+        </svg>
+      </div>
+
+      <h3 className="mt-6 text-xl font-bold text-primary md:text-2xl">
+        Unggul
+      </h3>
+
+      <p className="mt-3 text-base leading-7 text-muted">
+        Berkomitmen menghadirkan kualitas terbaik melalui peningkatan
+        kompetensi, kinerja, dan pelayanan secara berkesinambungan.
+      </p>
+    </div>
+  </div>
+</section>
+
 
       <Footer />
     </main>

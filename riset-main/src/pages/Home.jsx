@@ -1,7 +1,6 @@
 
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
-import ExploreCard from "../components/Explorecard";
 import Footer from "../components/Footer";
 
 function Home() {
@@ -9,7 +8,6 @@ function Home() {
     <main className="min-h-screen bg-background">
       <Navbar />
       <Hero />
-      <ExploreCard />
       <Footer />
     </main>
   );

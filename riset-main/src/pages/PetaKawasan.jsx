@@ -189,20 +189,18 @@ function PetaKawasan() {
 <div className="relative z-10 flex h-full w-full flex-col items-start justify-center px-6 pb-8 text-left sm:px-10 lg:px-12">
 
   <p className="text-[10px] font-bold tracking-[0.18em] text-accent sm:text-xs sm:tracking-[0.2em]">
-    SCIENCE TECHNO PARK AL-AMIN
+    EKSPLORASI KAWASAN AL-AMIN
   </p>
 
   <h1 className="mt-4 max-w-3xl text-2xl font-bold leading-tight text-white sm:mt-5 sm:text-3xl md:text-4xl lg:text-5xl">
-    Mengenal Lebih Dekat
+    Experience Livestock
     <br />
-    Kawasan Al-Amin
-    <br />
-    Techno Park
+    in Virtual Reality
   </h1>
 
   <p className="mt-4 max-w-xl text-xs leading-6 text-white/85 sm:mt-5 sm:text-sm sm:leading-7 md:text-base">
-    Mari jelajahi setiap sudut area kami, sembilan kawasan dengan
-    beragam pengalaman menarik.
+    Rasakan pengalaman menjelajahi kawasan peternakan secara
+    virtual melalui dunia digital Roblox
   </p>
 </div>
 

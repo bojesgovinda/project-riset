@@ -92,16 +92,17 @@ ${form.pesan}
         <div className="relative overflow-hidden rounded-2xl bg-primary px-7 py-14 md:px-12 md:py-20">
           <div className="relative z-10 max-w-3xl">
             <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent">
-              BERITA & INFORMASI
+              BERITA & INFORMASI AL-AMIN
             </p>
 
             <h1 className="text-3xl font-bold leading-tight text-white md:text-5xl">
-              Berita, informasi, dan cerita dari kawasan kami.
+              Stay Connected with Our Latest Updets 
             </h1>
 
             <p className="mt-5 max-w-2xl text-sm leading-7 text-white/75 md:text-base">
-              Temukan berbagai informasi, kegiatan, dan perkembangan
-              AL AMIN Science Techno Park.
+              Dapatkan informasi terbaru mengenai kegiatan dan perkembangan Science
+              Techno Park Al-Amin. Temukan berbagai berita, dokumentasi, serta aktivitas
+              seputar kawasan peternakan. Hubungi kami untuk mendapatkan informasi lebih lanjut
             </p>
           </div>
 
@@ -300,7 +301,7 @@ ${form.pesan}
                 type="submit"
                 className="w-full rounded-full bg-primary px-6 py-3 text-sm font-bold text-white transition hover:bg-primary/90"
               >
-                Kirim Pesan →
+                Kirim Pesan
               </button>
             </form>
           </div>

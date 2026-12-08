@@ -187,7 +187,6 @@ function DetailBerita() {
                 className="mt-5 inline-flex items-center gap-2 font-bold text-primary transition hover:text-accent"
               >
                 Jelajahi Peta Kawasan
-                <span>→</span>
               </Link>
             </div>
           </article>
@@ -214,12 +213,11 @@ function DetailBerita() {
             </p>
 
             <Link
-              to="/berita-kontak"
-              className="mt-4 flex items-center justify-between rounded-xl bg-background px-4 py-3 text-sm font-bold text-primary transition hover:bg-primary hover:text-white"
-            >
-              Semua Berita
-              <span>→</span>
-            </Link>
+  to="/peta-kawasan"
+  className="mt-5 inline-flex items-center justify-center rounded-xl bg-background px-6 py-3 text-sm font-bold text-primary transition hover:bg-primary hover:text-white"
+>
+  Jelajahi Peta Kawasan
+</Link>
           </aside>
         </div>
 
@@ -229,9 +227,9 @@ function DetailBerita() {
             to="/berita-kontak"
             className="inline-flex items-center gap-3 font-bold text-primary transition hover:text-accent"
           >
-            <span className="flex h-10 w-10 items-center justify-center rounded-full border border-border transition hover:border-accent">
-              ←
-            </span>
+           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-xl leading-none transition hover:border-accent">
+  ↩
+</span>
             Kembali ke Daftar Berita
           </Link>
         </div>

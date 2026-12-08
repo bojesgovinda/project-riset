@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 const facilities = [
   {
-    number: "01",
+    number: "1",
     name: "Sport Center & Rusun",
     category: "OLAHRAGA & HUNIAN",
     image: "/images/kawasan/zona-01.jpg",
@@ -13,7 +13,7 @@ const facilities = [
       "Area olahraga dan hunian yang dirancang untuk mendukung aktivitas, kenyamanan, serta kebutuhan pengunjung dan pengelola.",
   },
   {
-    number: "02",
+    number: "2",
     name: "Area Parkir",
     category: "FASILITAS PENDUKUNG",
     image: "/images/kawasan/zona-02.jpg",
@@ -21,7 +21,7 @@ const facilities = [
       "Area parkir yang disediakan untuk menunjang aksesibilitas dan kenyamanan pengunjung saat berada di kawasan.",
   },
   {
-    number: "03",
+    number: "3",
     name: "Stable Kuda & Grazing Area",
     category: "PETERNAKAN",
     image: "/images/kawasan/zona-03.jpg",
@@ -29,7 +29,7 @@ const facilities = [
       "Area kandang kuda dan padang penggembalaan untuk mengenal lingkungan peternakan serta aktivitas pemeliharaan kuda.",
   },
   {
-    number: "04",
+    number: "4",
     name: "Peternakan Sapi, Ayam & Kambing",
     category: "EDUKASI PETERNAKAN",
     image: "/images/kawasan/zona-04.jpg",
@@ -37,7 +37,7 @@ const facilities = [
       "Kawasan peternakan untuk mengenal pemeliharaan dan pengelolaan berbagai jenis hewan ternak.",
   },
   {
-    number: "05",
+    number: "5",
     name: "Pertanian & Agroteknopark",
     category: "PERTANIAN",
     image: "/images/kawasan/zona-05.jpg",
@@ -45,7 +45,7 @@ const facilities = [
       "Area pertanian dan agroteknopark sebagai ruang edukasi untuk mengenal tanaman, proses pertanian, serta inovasi agrikultur.",
   },
   {
-    number: "06",
+    number: "6",
     name: "Plaza Utama",
     category: "RUANG PUBLIK",
     image: "/images/kawasan/zona-06.jpg",
@@ -53,7 +53,7 @@ const facilities = [
       "Ruang terbuka utama yang menjadi titik berkumpul, bersantai, dan beraktivitas bersama di kawasan Science Techno Park.",
   },
   {
-    number: "07",
+    number: "7",
     name: "Utilitas & Pemeliharaan",
     category: "INFRASTRUKTUR",
     image: "/images/kawasan/zona-07.jpg",
@@ -61,7 +61,7 @@ const facilities = [
       "Area pendukung operasional kawasan yang berperan dalam menjaga fungsi, pemeliharaan, dan keberlangsungan fasilitas.",
   },
   {
-    number: "08",
+    number: "8",
     name: "Camping Ground & Lodge",
     category: "WISATA & AKOMODASI",
     image: "/images/kawasan/zona-08.jpg",
@@ -69,7 +69,7 @@ const facilities = [
       "Area camping dan lodge yang menawarkan pengalaman menikmati alam serta kegiatan rekreasi dan penginapan.",
   },
   {
-    number: "09",
+    number: "9",
     name: "Konservasi",
     category: "LINGKUNGAN",
     image: "/images/kawasan/zona-09.jpg",
@@ -87,18 +87,16 @@ function Fasilitas() {
       <section className="mx-auto w-full max-w-[1440px] px-6 pb-16 pt-0 lg:px-16">
         <div className="overflow-hidden rounded-2xl bg-primary p-6 md:p-10 lg:p-12">
           <p className="mb-5 text-xs font-bold tracking-[0.2em] text-accent">
-            AL AMIN SCIENCE TECHNO PARK
+            SARANA PENDUKUNG AL-AMIN 
           </p>
 
           <h1 className="max-w-3xl text-3xl font-bold leading-tight text-white md:text-4xl lg:text-5xl">
-            Fasilitas untuk menjelajahi, belajar, dan bertumbuh.
+            From Nature to Digital Innovation 
           </h1>
 
           <p className="mt-5 max-w-2xl text-sm leading-relaxed text-white/75 md:text-base">
-            Kenali berbagai fasilitas yang tersedia di AL AMIN Science
-            Techno Park. Setiap area dirancang untuk menghadirkan
-            pengalaman eksplorasi, edukasi, rekreasi, dan interaksi
-            dengan alam.
+            Menghubungkan potensi kawasan peternakan dengan inovasi
+            teknologi digital masa kini 
           </p>
 
           <Link
@@ -152,10 +150,6 @@ function Fasilitas() {
                   {facility.category}
                 </div>
 
-                {/* NUMBER */}
-                <div className="absolute bottom-4 right-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">
-                  {facility.number}
-                </div>
               </div>
 
               {/* FACILITY CONTENT */}
