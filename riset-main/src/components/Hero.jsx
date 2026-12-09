@@ -1,5 +1,5 @@
 
-import heroImage from "../assets/hero.png";
+import heroImage from "../assets/Hero-Beranda.webp";
 
 function Hero() {
   return (
@@ -27,6 +27,7 @@ function Hero() {
       <div className="relative z-20 flex min-h-[480px] items-center sm:min-h-[540px] lg:min-h-[600px]">
         <div className="mx-auto w-full max-w-[1440px] px-6 py-16 sm:px-10 lg:px-16">
           <div className="max-w-[760px]">
+
             {/* LABEL */}
             <p className="mb-6 text-sm font-bold uppercase tracking-[0.2em] text-[#D2B477] sm:text-base">
               AL-AMIN SCIENCE TECHNO PARK
@@ -59,11 +60,11 @@ function Hero() {
             {/* INFORMASI PENDUKUNG */}
             <div className="mt-10 flex items-center gap-3 border-t border-white/20 pt-6">
               <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-[#D2B477]" />
-
               <p className="text-base text-white/80 sm:text-lg">
                 Digitalisasi, eksplorasi kawasan, dan teknologi peternakan
               </p>
             </div>
+
           </div>
         </div>
       </div>
