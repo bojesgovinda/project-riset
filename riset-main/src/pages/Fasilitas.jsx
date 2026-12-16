@@ -10,7 +10,7 @@ const facilities = [
     category: "HUNIAN",
     image: "/images/kawasan/zona-01.jpg",
     description:
-      "Area olahraga dan hunian yang dirancang untuk mendukung aktivitas, kenyamanan, serta kebutuhan pengunjung dan pengelola.",
+      "Bangunan hunian bertingkat yang berfungsi sebagai tempat tinggal bagi penghuni dan dilengkapi fasilitas penunjang seperti ruang hunian, akses air bersih, listrik, serta sarana sanitasi untuk mendukung kenyamanan aktivitas sehari-hari.",
   },
   {
     number: "2",
@@ -18,7 +18,7 @@ const facilities = [
     category: "LABORATORIUM",
     image: "/images/kawasan/zona-02.jpg",
     description:
-      "Area parkir yang disediakan untuk menunjang aksesibilitas dan kenyamanan pengunjung saat berada di kawasan.",
+      "Bangunan yang digunakan sebagai tempat pelaksanaan kegiatan penelitian, pengujian, dan praktikum dengan didukung peralatan serta fasilitas khusus untuk menunjang kegiatan pembelajaran dan pengembangan ilmu pengetahuan.",
   },
   {
     number: "3",
@@ -26,7 +26,7 @@ const facilities = [
     category: "PERPUSTAKAAN",
     image: "/images/kawasan/zona-03.jpg",
     description:
-      "Area kandang kuda dan padang penggembalaan untuk mengenal lingkungan peternakan serta aktivitas pemeliharaan kuda.",
+      "Bangunan yang menyediakan berbagai koleksi buku, referensi, dan sumber informasi sebagai sarana membaca, belajar, serta menambah wawasan bagi pengunjung dan pengguna kawasan.",
   },
   {
     number: "4",
@@ -34,7 +34,7 @@ const facilities = [
     category: "PERKEBUNAN",
     image: "/images/kawasan/zona-04.jpg",
     description:
-      "Kawasan peternakan untuk mengenal pemeliharaan dan pengelolaan berbagai jenis hewan ternak.",
+      "Area yang dimanfaatkan untuk kegiatan penanaman dan pemeliharaan berbagai jenis tanaman, seperti buah-buahan dan tanaman produktif lainnya, sebagai sarana produksi, penghijauan, serta pembelajaran mengenai budidaya tanaman.",
   },
   {
     number: "5",
@@ -42,15 +42,15 @@ const facilities = [
     category: "PETERNAKAN",
     image: "/images/kawasan/zona-05.jpg",
     description:
-      "Area pertanian dan agroteknopark sebagai ruang edukasi untuk mengenal tanaman, proses pertanian, serta inovasi agrikultur.",
+      "Area yang digunakan untuk kegiatan pemeliharaan dan perawatan berbagai jenis hewan ternak, seperti sapi, ayam, dan kambing, dengan fasilitas pendukung berupa kandang serta tempat pakan untuk menunjang kesehatan dan kebutuhan ternak sehari-hari.",
   },
   {
     number: "6",
-    name: "Camping",
+    name: "Camping Ground",
     category: "CAMPING",
     image: "/images/kawasan/zona-06.jpg",
     description:
-      "Ruang terbuka utama yang menjadi titik berkumpul, bersantai, dan beraktivitas bersama di kawasan Science Techno Park.",
+      "Area terbuka yang disediakan sebagai tempat kegiatan berkemah dan rekreasi alam, dengan lingkungan yang mendukung aktivitas luar ruangan serta memberikan pengalaman bagi pengunjung untuk menikmati suasana alam secara langsung.",
   },
   {
     number: "7",
@@ -58,7 +58,7 @@ const facilities = [
     category: "Tempat Belajar",
     image: "/images/kawasan/zona-07.jpg",
     description:
-      "Area pendukung operasional kawasan yang berperan dalam menjaga fungsi, pemeliharaan, dan keberlangsungan fasilitas.",
+      "Bangunan yang berfungsi sebagai pusat kegiatan pembelajaran, pelatihan, dan diskusi dengan fasilitas pendukung yang dirancang untuk menunjang pertukaran pengetahuan, pengembangan keterampilan, serta kegiatan edukasi bagi pengunjung.",
   },
   {
     number: "8",
@@ -66,7 +66,7 @@ const facilities = [
     category: "Komunitas",
     image: "/images/kawasan/zona-08.jpg",
     description:
-      "Area camping dan lodge yang menawarkan pengalaman menikmati alam serta kegiatan rekreasi dan penginapan.",
+      "Bangunan yang berfungsi sebagai pusat kegiatan dan interaksi masyarakat, dilengkapi ruang serta fasilitas pendukung untuk berbagai aktivitas bersama, seperti pertemuan, diskusi, pelatihan, dan kegiatan komunitas.",
   },
   {
     number: "9",
@@ -74,7 +74,7 @@ const facilities = [
     category: "LINGKUNGAN",
     image: "/images/kawasan/zona-09.jpg",
     description:
-      "Area konservasi yang mendukung pelestarian lingkungan, keanekaragaman hayati, dan pembelajaran mengenai alam.",
+      "Area yang menyediakan berbagai fasilitas pelayanan umum untuk memenuhi kebutuhan pengunjung dan pengguna kawasan, seperti toilet, tempat istirahat, pusat informasi, serta fasilitas pendukung lainnya guna menunjang kenyamanan dan kelancaran aktivitas di lingkungan kawasan.",
   },
 ];
 
@@ -99,13 +99,6 @@ function Fasilitas() {
             teknologi digital masa kini 
           </p>
 
-          <Link
-            to="/peta-kawasan"
-            className="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-bold text-primary transition duration-200 hover:-translate-y-0.5 hover:bg-[#D5B985]"
-          >
-            Jelajahi Peta Kawasan
-            <span>↗</span>
-          </Link>
         </div>
       </section>
 

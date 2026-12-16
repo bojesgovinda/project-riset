@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "../components/Navbar";
@@ -9,23 +8,22 @@ const news = [
     id: "aktivitas-dan-kegiatan",
     category: "KEGIATAN",
     date: "Berita terbaru",
-    title: "Aktivitas dan Kegiatan AL AMIN Science Techno Park",
+    title: "UNPAB Resmikan dan Lakukan Peletakan Batu Pertama Science Techno Park Al-Amin",
     description:
-      "Berbagai aktivitas dan kegiatan menarik yang berlangsung di kawasan AL AMIN Science Techno Park.",
+      "UNPAB berkomitmen mengembangkan pendidikan, penelitian, dan pengabdian kepada masyarakat dengan mengintegrasikan ilmu pengetahuan, teknologi, serta nilai-nilai kemandirian.",
     content: `
 AL AMIN Science Techno Park merupakan kawasan yang dikembangkan sebagai tempat edukasi, penelitian, dan pengembangan teknologi.
 
 Melalui berbagai kegiatan, pengunjung dapat mengenal lebih dekat potensi kawasan serta berbagai aktivitas yang tersedia.
     `,
-    image: "/images/berita/berita-01.jpg",
+    image: "/images/berita/berita-01.jpeg",
   },
   {
     id: "belajar-dan-mengenal-lingkungan",
     category: "EDUKASI",
     date: "Informasi edukasi",
     title: "Belajar dan Mengenal Lingkungan Sekitar",
-    description:
-      "Mengenal ilmu pengetahuan, pertanian, peternakan, dan lingkungan.",
+    description: "Mengenal ilmu pengetahuan, pertanian, peternakan, dan lingkungan.",
     content: `
 Kawasan ini menjadi salah satu tempat untuk belajar mengenai lingkungan, pertanian, peternakan, dan ilmu pengetahuan.
 
@@ -38,8 +36,7 @@ Pengunjung dapat memperoleh pengalaman edukasi melalui pengenalan berbagai fasil
     category: "INFORMASI",
     date: "Informasi kawasan",
     title: "Mengenal Lebih Dekat Fasilitas Kawasan",
-    description:
-      "Informasi mengenai fasilitas dan potensi yang tersedia di kawasan.",
+    description: "Informasi mengenai fasilitas dan potensi yang tersedia di kawasan.",
     content: `
 AL AMIN Science Techno Park memiliki berbagai fasilitas yang mendukung kegiatan edukasi, rekreasi, pertanian, peternakan, dan pengembangan kawasan.
 
@@ -91,18 +88,16 @@ ${form.pesan}
       <section className="mx-auto w-full max-w-[1440px] px-6 pb-16 pt-0 lg:px-16">
         <div className="relative overflow-hidden rounded-2xl bg-primary px-7 py-14 md:px-12 md:py-20">
           <div className="relative z-10 max-w-3xl">
-            <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent">
-              BERITA & INFORMASI AL-AMIN
-            </p>
+            <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent">BERITA & INFORMASI AL-AMIN</p>
 
             <h1 className="text-3xl font-bold leading-tight text-white md:text-5xl">
-              Stay Connected with Our Latest Updets 
+              Stay Connected with Our Latest Updets
             </h1>
 
             <p className="mt-5 max-w-2xl text-sm leading-7 text-white/75 md:text-base">
-              Dapatkan informasi terbaru mengenai kegiatan dan perkembangan Science
-              Techno Park Al-Amin. Temukan berbagai berita, dokumentasi, serta aktivitas
-              seputar kawasan peternakan. Hubungi kami untuk mendapatkan informasi lebih lanjut
+              Dapatkan informasi terbaru mengenai kegiatan dan perkembangan Science Techno Park Al-Amin. Temukan
+              berbagai berita, dokumentasi, serta aktivitas seputar kawasan peternakan. Hubungi kami untuk mendapatkan
+              informasi lebih lanjut
             </p>
           </div>
 
@@ -115,13 +110,10 @@ ${form.pesan}
       {/* DAFTAR BERITA */}
       <section className="mx-auto w-full max-w-[1440px] px-6 py-16 lg:px-16 lg:py-20">
         <div className="mb-10">
-          <h2 className="text-3xl font-bold text-primary md:text-4xl">
-            Berita dan Kegiatan
-          </h2>
+          <h2 className="text-3xl font-bold text-primary md:text-4xl">Berita dan Kegiatan</h2>
 
           <p className="mt-3 max-w-2xl text-sm leading-7 text-muted md:text-base">
-            Ikuti informasi terbaru mengenai kegiatan dan berbagai
-            perkembangan di AL AMIN Science Techno Park.
+            Ikuti informasi terbaru mengenai kegiatan dan berbagai perkembangan di AL AMIN Science Techno Park.
           </p>
         </div>
 
@@ -131,13 +123,13 @@ ${form.pesan}
               key={item.id}
               className="group overflow-hidden rounded-2xl border border-border bg-surface transition duration-300 hover:-translate-y-1 hover:shadow-lg"
             >
-              {/* GAMBAR BERITA */}
-              <div className="overflow-hidden">
+              {/* GAMBAR BERITA - RASIO 1:1 */}
+              <div className="relative w-full overflow-hidden bg-background" style={{ aspectRatio: "1 / 1" }}>
                 <img
                   src={item.image}
                   alt={item.title}
                   loading="lazy"
-                  className="h-56 w-full object-cover transition duration-500 group-hover:scale-105"
+                  className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
                 />
               </div>
 
@@ -148,18 +140,12 @@ ${form.pesan}
                     {item.category}
                   </span>
 
-                  <span className="text-xs text-muted">
-                    {item.date}
-                  </span>
+                  <span className="text-xs text-muted">{item.date}</span>
                 </div>
 
-                <h3 className="text-xl font-bold leading-snug text-primary">
-                  {item.title}
-                </h3>
+                <h3 className="text-xl font-bold leading-snug text-primary">{item.title}</h3>
 
-                <p className="mt-3 text-sm leading-7 text-muted">
-                  {item.description}
-                </p>
+                <p className="mt-3 text-sm leading-7 text-muted">{item.description}</p>
 
                 <div className="mt-6 flex justify-center">
                   <Link
@@ -176,41 +162,26 @@ ${form.pesan}
       </section>
 
       {/* KONTAK DAN LOKASI */}
-      <section
-        id="kontak"
-        className="mx-auto w-full max-w-[1440px] px-6 pb-20 lg:px-16"
-      >
+      <section id="kontak" className="mx-auto w-full max-w-[1440px] px-6 pb-20 lg:px-16">
         <div className="mb-10">
-          <h2 className="text-3xl font-bold text-primary md:text-4xl">
-            Hubungi dan Temukan Kami
-          </h2>
+          <h2 className="text-3xl font-bold text-primary md:text-4xl">Hubungi dan Temukan Kami</h2>
 
           <p className="mt-3 text-sm leading-7 text-muted">
-            Sampaikan pertanyaan atau kunjungi lokasi Al-Amin Science
-            Techno Park.
+            Sampaikan pertanyaan atau kunjungi lokasi Al-Amin Science Techno Park.
           </p>
         </div>
 
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
-
           {/* FORM PESAN */}
           <div className="rounded-2xl border border-border bg-surface p-6 md:p-8">
-            <h3 className="text-2xl font-bold text-primary">
-              Kirim Pesan
-            </h3>
+            <h3 className="text-2xl font-bold text-primary">Kirim Pesan</h3>
 
-            <p className="mb-6 mt-2 text-sm text-muted">
-              Isi formulir berikut untuk menghubungi kami.
-            </p>
+            <p className="mb-6 mt-2 text-sm text-muted">Isi formulir berikut untuk menghubungi kami.</p>
 
             <form onSubmit={handleSubmit} className="space-y-5">
-
               {/* NAMA */}
               <div>
-                <label
-                  htmlFor="nama"
-                  className="mb-2 block text-sm font-bold text-primary"
-                >
+                <label htmlFor="nama" className="mb-2 block text-sm font-bold text-primary">
                   Nama Lengkap
                 </label>
 
@@ -228,10 +199,7 @@ ${form.pesan}
 
               {/* EMAIL */}
               <div>
-                <label
-                  htmlFor="email"
-                  className="mb-2 block text-sm font-bold text-primary"
-                >
+                <label htmlFor="email" className="mb-2 block text-sm font-bold text-primary">
                   Email
                 </label>
 
@@ -249,10 +217,7 @@ ${form.pesan}
 
               {/* SUBJEK */}
               <div>
-                <label
-                  htmlFor="subjek"
-                  className="mb-2 block text-sm font-bold text-primary"
-                >
+                <label htmlFor="subjek" className="mb-2 block text-sm font-bold text-primary">
                   Subjek
                 </label>
 
@@ -270,10 +235,7 @@ ${form.pesan}
 
               {/* PESAN */}
               <div>
-                <label
-                  htmlFor="pesan"
-                  className="mb-2 block text-sm font-bold text-primary"
-                >
+                <label htmlFor="pesan" className="mb-2 block text-sm font-bold text-primary">
                   Pesan
                 </label>
 
@@ -300,13 +262,10 @@ ${form.pesan}
 
           {/* GOOGLE MAPS */}
           <div className="flex flex-col rounded-2xl bg-primary p-6 md:p-8">
-            <h3 className="text-center text-2xl font-bold text-white">
-              Lokasi Kami
-            </h3>
+            <h3 className="text-center text-2xl font-bold text-white">Lokasi Kami</h3>
 
             <p className="mb-6 mt-2 text-center text-sm leading-7 text-white/75">
-              Temukan lokasi AL AMIN Science Techno Park melalui
-              peta berikut.
+              Temukan lokasi AL AMIN Science Techno Park melalui peta berikut.
             </p>
 
             <div className="min-h-[400px] flex-1 overflow-hidden rounded-xl bg-white">

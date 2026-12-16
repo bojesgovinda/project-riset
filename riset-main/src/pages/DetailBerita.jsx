@@ -1,4 +1,3 @@
-
 import { Link, useParams } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -8,23 +7,31 @@ const news = [
     id: "aktivitas-dan-kegiatan",
     category: "KEGIATAN",
     date: "Berita terbaru",
-    title: "Aktivitas dan Kegiatan AL AMIN Science Techno Park",
-    description:
-      "Berbagai aktivitas dan kegiatan menarik yang berlangsung di kawasan AL AMIN Science Techno Park.",
+    title: "UNPAB Resmikan dan Lakukan Peletakan Batu Pertama Science Techno Park Al-Amin",
+    description: "Berbagai aktivitas dan kegiatan menarik yang berlangsung di kawasan AL AMIN Science Techno Park.",
     content: `
-AL AMIN Science Techno Park merupakan kawasan yang dikembangkan sebagai tempat edukasi, penelitian, dan pengembangan teknologi.
+Medan, 14 Februari 2026 — Universitas Pembangunan Panca Budi (UNPAB) menandai langkah strategis dalam penguatan ekosistem riset dan inovasi melalui peresmian penandatanganan prasasti pengembangan Science Techno Park Al-Amin yang berlokasi di kawasan Gelugur Rimbun, Sabtu (14/2).
 
-Melalui berbagai kegiatan, pengunjung dapat mengenal lebih dekat potensi kawasan serta berbagai aktivitas yang tersedia.
+Peresmian dilakukan langsung oleh Rektor UNPAB, Muhammad Isa Indrawan bersama beberapa Tokoh Masyarakat sebagai simbol dimulainya fase pengembangan kawasan terpadu berbasis teknologi dan keberlanjutan lingkungan.
+
+Science Techno Park Al-Amin dirancang sebagai pusat pengembangan riset terapan, inovasi teknologi, kewirausahaan, serta kolaborasi antara akademisi, industri, dan masyarakat. Kawasan ini diharapkan menjadi laboratorium terbuka (living laboratory) bagi mahasiswa dalam mengimplementasikan ilmu secara praktis.
+
+Dalam kesempatan tersebut, turut dilaksanakan serah terima pemakaian rumah susun (rusun) sebagai fasilitas pendukung, serta serah terima hibah lahan makam sebagai bagian dari penataan dan pengembangan kawasan terpadu kampus. Rektor UNPAB menyampaikan bahwa pengembangan Science Techno Park Al-Amin merupakan wujud komitmen institusi dalam menjawab tantangan transformasi digital dan pembangunan berkelanjutan.
+
+“Kami ingin menghadirkan ruang inovasi yang tidak hanya mendukung pembelajaran, tetapi juga melahirkan solusi nyata bagi masyarakat,” ungkapnya.
+
+Kegiatan juga dirangkaikan dengan mini tour kawasan Science Techno Park Al-Amin untuk memperkenalkan konsep pengembangan dan potensi kolaborasi lintas disiplin.
+
+Melalui peresmian ini, UNPAB semakin memperkuat posisinya sebagai perguruan tinggi yang progresif dalam membangun integrasi antara pendidikan, riset, teknologi, dan keberlanjutan lingkungan.
     `,
-    image: "/images/berita/berita-01.jpg",
+    image: "/images/berita/berita-01.jpeg",
   },
   {
     id: "belajar-dan-mengenal-lingkungan",
     category: "EDUKASI",
     date: "Informasi edukasi",
     title: "Belajar dan Mengenal Lingkungan Sekitar",
-    description:
-      "Mengenal ilmu pengetahuan, pertanian, peternakan, dan lingkungan.",
+    description: "Mengenal ilmu pengetahuan, pertanian, peternakan, dan lingkungan.",
     content: `
 Kawasan ini menjadi salah satu tempat untuk belajar mengenai lingkungan, pertanian, peternakan, dan ilmu pengetahuan.
 
@@ -37,8 +44,7 @@ Pengunjung dapat memperoleh pengalaman edukasi melalui pengenalan berbagai fasil
     category: "INFORMASI",
     date: "Informasi kawasan",
     title: "Mengenal Lebih Dekat Fasilitas Kawasan",
-    description:
-      "Informasi mengenai fasilitas dan potensi yang tersedia di kawasan.",
+    description: "Informasi mengenai fasilitas dan potensi yang tersedia di kawasan.",
     content: `
 AL AMIN Science Techno Park memiliki berbagai fasilitas yang mendukung kegiatan edukasi, rekreasi, pertanian, peternakan, dan pengembangan kawasan.
 
@@ -62,13 +68,10 @@ function DetailBerita() {
             !
           </span>
 
-          <h1 className="text-3xl font-bold text-primary">
-            Berita Tidak Ditemukan
-          </h1>
+          <h1 className="text-3xl font-bold text-primary">Berita Tidak Ditemukan</h1>
 
           <p className="mt-4 max-w-md leading-7 text-muted">
-            Maaf, berita yang kamu cari tidak tersedia atau mungkin sudah
-            dipindahkan.
+            Maaf, berita yang kamu cari tidak tersedia atau mungkin sudah dipindahkan.
           </p>
 
           <Link
@@ -90,30 +93,21 @@ function DetailBerita() {
 
       {/* KONTEN ARTIKEL */}
       <section className="mx-auto w-full max-w-[1200px] px-5 pb-20 pt-8 md:px-8 lg:px-12 lg:pt-12">
-
         {/* BREADCRUMB */}
         <div className="mb-10 flex flex-wrap items-center gap-2 text-sm text-muted">
-          <Link
-            to="/"
-            className="transition hover:text-primary"
-          >
+          <Link to="/" className="transition hover:text-primary">
             Beranda
           </Link>
 
           <span>/</span>
 
-          <Link
-            to="/berita-kontak"
-            className="transition hover:text-primary"
-          >
+          <Link to="/berita-kontak" className="transition hover:text-primary">
             Berita
           </Link>
 
           <span>/</span>
 
-          <span className="font-semibold text-primary">
-            Detail Berita
-          </span>
+          <span className="font-semibold text-primary">Detail Berita</span>
         </div>
 
         {/* HEADER ARTIKEL */}
@@ -123,71 +117,35 @@ function DetailBerita() {
               {berita.category}
             </span>
 
-            <span className="text-sm text-muted">
-              {berita.date}
-            </span>
+            <span className="text-sm text-muted">{berita.date}</span>
           </div>
 
           <h1 className="text-3xl font-bold leading-tight tracking-tight text-primary md:text-5xl lg:text-[52px]">
             {berita.title}
           </h1>
 
-          <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-muted md:text-lg">
-            {berita.description}
-          </p>
+          <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-muted md:text-lg">{berita.description}</p>
 
           <div className="mx-auto mt-8 h-1 w-16 rounded-full bg-accent" />
         </header>
 
-        {/* GAMBAR UTAMA */}
-        <div className="relative mb-12 overflow-hidden rounded-2xl bg-border shadow-sm md:rounded-3xl">
-          <img
-            src={berita.image}
-            alt={berita.title}
-            className="h-[260px] w-full object-cover md:h-[460px] lg:h-[520px]"
-          />
+        {/* GAMBAR UTAMA - RASIO 1:1 */}
+        <div className="mx-auto mb-12 aspect-square w-full max-w-3xl overflow-hidden rounded-2xl bg-border shadow-sm md:rounded-3xl">
+          <img src={berita.image} alt={berita.title} className="h-full w-full object-cover" />
         </div>
 
         {/* ISI DAN SIDEBAR */}
         <div className="mx-auto grid max-w-5xl grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-16">
-
           {/* ISI BERITA */}
           <article className="min-w-0">
             <div className="mb-7 border-b border-border pb-5">
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent">
-                Artikel
-              </p>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent">Artikel</p>
 
-              <h2 className="mt-2 text-xl font-bold text-primary">
-                Informasi Kawasan
-              </h2>
+              <h2 className="mt-2 text-xl font-bold text-primary">Berita Resmi Al-Amin</h2>
             </div>
 
             <div className="whitespace-pre-line text-base leading-8 text-text md:text-lg md:leading-9">
               {berita.content.trim()}
-            </div>
-
-            {/* PENUTUP ARTIKEL */}
-            <div className="mt-12 rounded-2xl border border-border bg-surface p-6 md:p-8">
-              <p className="text-sm font-bold uppercase tracking-wider text-accent">
-                Jelajahi Lebih Lanjut
-              </p>
-
-              <h3 className="mt-3 text-xl font-bold text-primary">
-                Kenali AL AMIN Science Techno Park
-              </h3>
-
-              <p className="mt-3 text-sm leading-7 text-muted">
-                Temukan informasi mengenai kawasan, fasilitas, dan
-                potensi yang tersedia di AL AMIN Science Techno Park.
-              </p>
-
-              <Link
-                to="/peta-kawasan"
-                className="mt-5 inline-flex items-center gap-2 font-bold text-primary transition hover:text-accent"
-              >
-                Jelajahi Peta Kawasan
-              </Link>
             </div>
           </article>
 
@@ -197,27 +155,22 @@ function DetailBerita() {
               A
             </div>
 
-            <h3 className="text-lg font-bold text-primary">
-              AL AMIN Science Techno Park
-            </h3>
+            <h3 className="text-lg font-bold text-primary">AL AMIN Science Techno Park</h3>
 
             <p className="mt-3 text-sm leading-7 text-muted">
-              Media informasi dan pengenalan kawasan Science Techno Park
-              Al-Amin.
+              Media informasi dan pengenalan kawasan Science Techno Park Al-Amin.
             </p>
 
             <div className="my-6 h-px bg-border" />
 
-            <p className="text-xs font-bold uppercase tracking-wider text-muted">
-              Baca Artikel Lainnya
-            </p>
+            <p className="text-xs font-bold uppercase tracking-wider text-muted">Baca Artikel Lainnya</p>
 
             <Link
-  to="/peta-kawasan"
-  className="mt-5 inline-flex items-center justify-center rounded-xl bg-background px-6 py-3 text-sm font-bold text-primary transition hover:bg-primary hover:text-white"
->
-  Jelajahi Peta Kawasan
-</Link>
+              to="/berita-kontak"
+              className="mt-5 inline-flex items-center justify-center rounded-xl bg-background px-6 py-3 text-sm font-bold text-primary transition hover:bg-primary hover:text-white"
+            >
+              Baca Berita Lainnya
+            </Link>
           </aside>
         </div>
 
@@ -227,9 +180,9 @@ function DetailBerita() {
             to="/berita-kontak"
             className="inline-flex items-center gap-3 font-bold text-primary transition hover:text-accent"
           >
-           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-xl leading-none transition hover:border-accent">
-  ↩
-</span>
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-xl leading-none transition hover:border-accent">
+              ↩
+            </span>
             Kembali ke Daftar Berita
           </Link>
         </div>
