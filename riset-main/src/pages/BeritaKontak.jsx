@@ -115,10 +115,6 @@ ${form.pesan}
       {/* DAFTAR BERITA */}
       <section className="mx-auto w-full max-w-[1440px] px-6 py-16 lg:px-16 lg:py-20">
         <div className="mb-10">
-          <p className="mb-3 text-xs font-bold tracking-widest text-accent">
-            INFORMASI TERBARU
-          </p>
-
           <h2 className="text-3xl font-bold text-primary md:text-4xl">
             Berita dan Kegiatan
           </h2>
@@ -185,16 +181,12 @@ ${form.pesan}
         className="mx-auto w-full max-w-[1440px] px-6 pb-20 lg:px-16"
       >
         <div className="mb-10">
-          <p className="mb-3 text-xs font-bold tracking-widest text-accent">
-            HUBUNGI KAMI
-          </p>
-
           <h2 className="text-3xl font-bold text-primary md:text-4xl">
             Hubungi dan Temukan Kami
           </h2>
 
           <p className="mt-3 text-sm leading-7 text-muted">
-            Sampaikan pertanyaan atau kunjungi lokasi AL AMIN Science
+            Sampaikan pertanyaan atau kunjungi lokasi Al-Amin Science
             Techno Park.
           </p>
         </div>

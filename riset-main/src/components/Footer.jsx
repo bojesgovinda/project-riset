@@ -106,7 +106,7 @@ function Footer() {
                   AL AMIN Science Techno Park
                   <br />
                   <span className="text-xs text-white/50">
-                    Tambahkan alamat lengkap kawasan
+                    Jl. Berdikari Dusun 3 no 200 Buluhipes, Sampe Cita, Kec. Kutalimbaru, Kabupaten Deli Serdang, Sumatera Utara 20354
                   </span>
                 </span>
               </li>
@@ -162,7 +162,7 @@ function Footer() {
                   href="tel:+620000000000"
                   className="transition-colors hover:text-accent"
                 >
-                  +62 xxx-xxxx-xxxx
+                  +62 812-3456-7890
                 </a>
               </li>
             </ul>
@@ -284,7 +284,7 @@ function Footer() {
         {/* COPYRIGHT */}
         <div className="flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
           <p className="text-xs text-white/60">
-            © {new Date().getFullYear()} AL AMIN Science Techno Park.
+            © {new Date().getFullYear()} Al-Amin Science Techno Park.
             All rights reserved.
           </p>
 

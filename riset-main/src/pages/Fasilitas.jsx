@@ -6,71 +6,71 @@ import { Link } from "react-router-dom";
 const facilities = [
   {
     number: "1",
-    name: "Sport Center & Rusun",
-    category: "OLAHRAGA & HUNIAN",
+    name: "Rusun",
+    category: "HUNIAN",
     image: "/images/kawasan/zona-01.jpg",
     description:
       "Area olahraga dan hunian yang dirancang untuk mendukung aktivitas, kenyamanan, serta kebutuhan pengunjung dan pengelola.",
   },
   {
     number: "2",
-    name: "Area Parkir",
-    category: "FASILITAS PENDUKUNG",
+    name: "Laboratorium",
+    category: "LABORATORIUM",
     image: "/images/kawasan/zona-02.jpg",
     description:
       "Area parkir yang disediakan untuk menunjang aksesibilitas dan kenyamanan pengunjung saat berada di kawasan.",
   },
   {
     number: "3",
-    name: "Stable Kuda & Grazing Area",
-    category: "PETERNAKAN",
+    name: "Perpustakaan",
+    category: "PERPUSTAKAAN",
     image: "/images/kawasan/zona-03.jpg",
     description:
       "Area kandang kuda dan padang penggembalaan untuk mengenal lingkungan peternakan serta aktivitas pemeliharaan kuda.",
   },
   {
     number: "4",
-    name: "Peternakan Sapi, Ayam & Kambing",
-    category: "EDUKASI PETERNAKAN",
+    name: "Perkebunan",
+    category: "PERKEBUNAN",
     image: "/images/kawasan/zona-04.jpg",
     description:
       "Kawasan peternakan untuk mengenal pemeliharaan dan pengelolaan berbagai jenis hewan ternak.",
   },
   {
     number: "5",
-    name: "Pertanian & Agroteknopark",
-    category: "PERTANIAN",
+    name: "Peternakan",
+    category: "PETERNAKAN",
     image: "/images/kawasan/zona-05.jpg",
     description:
       "Area pertanian dan agroteknopark sebagai ruang edukasi untuk mengenal tanaman, proses pertanian, serta inovasi agrikultur.",
   },
   {
     number: "6",
-    name: "Plaza Utama",
-    category: "RUANG PUBLIK",
+    name: "Camping",
+    category: "CAMPING",
     image: "/images/kawasan/zona-06.jpg",
     description:
       "Ruang terbuka utama yang menjadi titik berkumpul, bersantai, dan beraktivitas bersama di kawasan Science Techno Park.",
   },
   {
     number: "7",
-    name: "Utilitas & Pemeliharaan",
-    category: "INFRASTRUKTUR",
+    name: "Learning Hub",
+    category: "Tempat Belajar",
     image: "/images/kawasan/zona-07.jpg",
     description:
       "Area pendukung operasional kawasan yang berperan dalam menjaga fungsi, pemeliharaan, dan keberlangsungan fasilitas.",
   },
   {
     number: "8",
-    name: "Camping Ground & Lodge",
-    category: "WISATA & AKOMODASI",
+    name: "Comunity Hub",
+    category: "Komunitas",
     image: "/images/kawasan/zona-08.jpg",
     description:
       "Area camping dan lodge yang menawarkan pengalaman menikmati alam serta kegiatan rekreasi dan penginapan.",
   },
   {
     number: "9",
-    name: "Konservasi",
+    name: "Public Service Area",
     category: "LINGKUNGAN",
     image: "/images/kawasan/zona-09.jpg",
     description:
@@ -112,22 +112,13 @@ function Fasilitas() {
       {/* FACILITIES SECTION */}
       <section className="mx-auto w-full max-w-[1440px] px-6 pb-20 lg:px-16">
         {/* SECTION HEADER */}
-        <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-          <div>
-            <p className="mb-3 text-xs font-bold tracking-[0.2em] text-accent">
-              DISCOVER OUR FACILITIES
-            </p>
-
-            <h2 className="text-3xl font-bold text-primary md:text-4xl">
-              Jelajahi Fasilitas
-            </h2>
-          </div>
-
-          <p className="max-w-md text-sm leading-relaxed text-muted">
-            Temukan berbagai area dan fasilitas yang dapat menjadi
-            bagian dari pengalaman petualangan Anda.
-          </p>
-        </div>
+        <div className="mb-10 flex flex-col items-center justify-center gap-4 text-center">
+  <div>
+    <h2 className="text-3xl font-bold text-primary md:text-4xl">
+      Jelajahi Fasilitas
+    </h2>
+  </div>
+</div>
 
         {/* FACILITIES GRID */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">

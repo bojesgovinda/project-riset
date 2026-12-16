@@ -36,7 +36,7 @@ function About() {
       <Navbar />
 
       {/* HERO */}
-      <section className="mx-auto w-full max-w-[1440px] px-6 pt-3 pb-14 lg:px-16">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pt-0 pb-14 lg:px-16">
         <div className="relative overflow-hidden rounded-2xl bg-primary px-7 py-14 md:px-12 md:py-20 lg:px-16">
           {/* DEKORASI */}
           <div className="pointer-events-none absolute -right-20 -top-28 h-80 w-80 rounded-full border border-white/10" />
@@ -48,7 +48,7 @@ function About() {
             </p>
 
             <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-              Discover the Word of Modern Livestock 
+              Mengenal Kawasan Pengembangan Al-Amin Science Techo Park 
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/75 md:text-lg">
@@ -60,13 +60,10 @@ function About() {
       </section>
 
       {/* TENTANG AL-AMIN */}
-      <section className="mx-auto w-full max-w-[1440px] px-6 py-12 lg:px-16 lg:py-16">
+      <section className="mx-auto w-full max-w-[1440px] px-6 pt-4 pb-12 lg:px-16 lg:pt-6 lg:pb-16">
         <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-2 lg:gap-16">
           <div>
-            <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent sm:text-sm">
-              TENTANG KAMI
-            </p>
-
+            
             <h2 className="text-3xl font-bold leading-tight text-primary md:text-4xl">
               Mengenal Al-Amin Science Techno Park
             </h2>
@@ -87,22 +84,13 @@ function About() {
           {/* GAMBAR TENTANG AL-AMIN */}
           <div className="relative min-h-[300px] overflow-hidden rounded-2xl bg-surface md:min-h-[400px]">
             <img
-              src="/images/tentang-alamin.jpg"
+              src="/public/images/about/about-STP.webp"
               alt="Kawasan AL AMIN Science Techno Park"
               className="absolute inset-0 h-full w-full object-cover"
               onError={(e) => {
                 e.currentTarget.style.display = "none";
               }}
             />
-
-            <div className="absolute inset-0 flex items-center justify-center bg-primary/10">
-              <div className="rounded-xl bg-background/90 px-8 py-6 text-center shadow-lg">
-                <h3 className="text-3xl font-bold text-primary">AL AMIN</h3>
-                <p className="mt-2 text-xs font-semibold tracking-[0.25em] text-muted">
-                  SCIENCE TECHNO PARK
-                </p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -111,16 +99,13 @@ function About() {
       <section className="bg-[#F0F1EA] py-16 md:py-20">
         <div className="mx-auto w-full max-w-[1440px] px-6 lg:px-16">
           <div className="mb-10 max-w-2xl">
-            <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent sm:text-sm">
-              ARAH DAN TUJUAN
-            </p>
-
+            
             <h2 className="text-3xl font-bold text-primary md:text-4xl">
               Visi dan Misi
             </h2>
 
             <p className="mt-4 text-base leading-7 text-muted">
-              Gambaran arah pengembangan AL AMIN Science Techno Park dalam
+              Gambaran arah pengembangan Al-Amin Science Techno Park dalam
               menghadirkan kawasan yang edukatif dan bermanfaat.
             </p>
           </div>
@@ -165,10 +150,7 @@ function About() {
 <section className="mx-auto w-full max-w-[1440px] px-6 py-16 lg:px-16 lg:py-20">
   {/* JUDUL SECTION */}
   <div className="mb-10 text-center">
-    <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent sm:text-sm">
-      NILAI KAMI
-    </p>
-
+    
     <h2 className="text-3xl font-bold text-primary md:text-4xl">
       Nilai-Nilai Kami
     </h2>
