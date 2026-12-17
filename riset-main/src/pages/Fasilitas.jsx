@@ -83,24 +83,60 @@ function Fasilitas() {
     <main className="min-h-screen bg-background">
       <Navbar />
 
-      {/* HERO SECTION */}
-      <section className="mx-auto w-full max-w-[1440px] px-6 pb-16 pt-0 lg:px-16">
-        <div className="overflow-hidden rounded-2xl bg-primary p-6 md:p-10 lg:p-12">
-          <p className="mb-5 text-xs font-bold tracking-[0.2em] text-accent">
-            SARANA PENDUKUNG AL-AMIN 
-          </p>
+      
+{/* HERO SECTION */}
+<section className="mx-auto w-full max-w-[1440px] px-6 pb-16 pt-0 lg:px-16">
+  <div className="relative isolate overflow-hidden rounded-2xl bg-primary px-8 py-14 md:px-12 md:py-16 lg:px-16 lg:py-20">
 
-          <h1 className="max-w-3xl text-3xl font-bold leading-tight text-white md:text-4xl lg:text-5xl">
-            From Nature to Digital Innovation 
-          </h1>
+    {/* KONTEN HERO */}
+    <div className="relative z-10 max-w-3xl">
+      <p className="mb-5 text-xs font-bold tracking-[0.2em] text-accent">
+        SARANA PENDUKUNG AL-AMIN
+      </p>
 
-          <p className="mt-5 max-w-2xl text-sm leading-relaxed text-white/75 md:text-base">
-            Menghubungkan potensi kawasan peternakan dengan inovasi
-            teknologi digital masa kini 
-          </p>
+      <h1 className="max-w-2xl text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
+        Fasilitas untuk Edukasi dan Inovasi
+      </h1>
 
-        </div>
-      </section>
+      <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/75 md:text-lg">
+        Menghubungkan potensi kawasan peternakan dengan inovasi teknologi digital masa kini.
+      </p>
+    </div>
+
+    {/* DEKORASI GEOMETRIS */}
+    <div className="pointer-events-none absolute inset-0 overflow-hidden">
+
+      {/* LINGKARAN BESAR */}
+      <div className="absolute -right-28 -top-40 h-[500px] w-[500px] rounded-full border border-accent/30 md:-right-20 md:h-[600px] md:w-[600px]" />
+
+      {/* LINGKARAN KEDUA */}
+      <div className="absolute -right-12 -top-24 h-[380px] w-[380px] rounded-full border border-white/10 md:right-0 md:h-[460px] md:w-[460px]" />
+
+      {/* LINGKARAN KETIGA */}
+      <div className="absolute right-8 top-12 h-64 w-64 rounded-full border border-accent/20 md:right-20 md:top-16 md:h-80 md:w-80" />
+
+      {/* EFEK CAHAYA */}
+      <div className="absolute right-20 top-20 h-40 w-40 rounded-full bg-accent/10 blur-3xl md:right-40 md:top-24 md:h-56 md:w-56" />
+
+      {/* KOTAK GEOMETRIS */}
+      <div className="absolute -bottom-16 right-32 h-36 w-36 rotate-45 border border-white/10 md:right-60 md:h-48 md:w-48" />
+
+      {/* TITIK DEKORATIF */}
+      <div className="absolute right-16 top-16 h-3 w-3 rounded-full bg-accent/80 md:right-44 md:top-20" />
+
+      <div className="absolute bottom-20 right-20 h-2 w-2 rounded-full bg-white/50 md:right-40" />
+
+      {/* GARIS AKSEN */}
+      <div className="absolute bottom-16 right-8 h-px w-32 bg-accent/40 md:right-20 md:w-52" />
+
+    </div>
+
+    {/* OVERLAY GRADASI */}
+    <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary via-primary/95 to-transparent" />
+
+  </div>
+</section>
+
 
       {/* FACILITIES SECTION */}
       <section className="mx-auto w-full max-w-[1440px] px-6 pb-20 lg:px-16">

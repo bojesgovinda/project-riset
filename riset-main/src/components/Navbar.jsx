@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
+import { VIRTUAL_TOUR_URL } from "../constants/links";
 
 const menus = [
   { name: "Beranda", to: "/", type: "page" },
@@ -74,7 +75,9 @@ function Navbar() {
 
         {/* DESKTOP BUTTON */}
         <a
-          href="/#kunjungan"
+          href={VIRTUAL_TOUR_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           className="hidden items-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-primary/90 hover:shadow-md lg:inline-flex"
         >
           Mulai Virtual Tour
@@ -124,8 +127,11 @@ function Navbar() {
           >
             {menus.map(renderMenu)}
 
+            {/* MOBILE VIRTUAL TOUR */}
             <a
-              href="/#kunjungan"
+              href={VIRTUAL_TOUR_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setMenuOpen(false)}
               tabIndex={menuOpen ? 0 : -1}
               className="w-fit rounded-full bg-primary px-5 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-primary/90"

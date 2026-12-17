@@ -130,10 +130,10 @@ function Footer() {
 
                 <span>
                   <a
-                    href="mailto:email@domain.com"
+                    href="mailto:email@gmail.com"
                     className="transition-colors hover:text-accent"
                   >
-                    email@domain.com
+                    al-amintechnopark@gmail.com
                   </a>
                   <br />
                   <span className="text-xs text-white/50">
@@ -182,7 +182,7 @@ function Footer() {
             <div className="flex items-center gap-3">
               {/* INSTAGRAM */}
               <a
-                href="https://www.instagram.com/"
+                href="https://www.instagram.com/unpabofficial?gwpx=NTJta3E1Z2Rjc3Rk"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
@@ -207,7 +207,7 @@ function Footer() {
 
               {/* FACEBOOK */}
               <a
-                href="https://www.facebook.com/"
+                href="https://www.facebook.com/share/1aPNWouZqU/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
@@ -230,7 +230,7 @@ function Footer() {
 
               {/* YOUTUBE */}
               <a
-                href="https://www.youtube.com/"
+                href="https://youtube.com/@unpabtv?si=C29bwjXJsKtcu0hR"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="YouTube"
@@ -254,7 +254,7 @@ function Footer() {
 
               {/* TIKTOK */}
               <a
-                href="https://www.tiktok.com/"
+                href="https://www.tiktok.com/@unpabofficial?_r=1&_t=ZS-9CIYYPWDSqq"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="TikTok"

@@ -4,11 +4,11 @@ import Footer from "../components/Footer";
 
 const news = [
   {
-    id: "aktivitas-dan-kegiatan",
+    id: "detail-berita-1",
     category: "KEGIATAN",
     date: "Berita terbaru",
     title: "UNPAB Resmikan dan Lakukan Peletakan Batu Pertama Science Techno Park Al-Amin",
-    description: "Berbagai aktivitas dan kegiatan menarik yang berlangsung di kawasan AL AMIN Science Techno Park.",
+    description: "Berbagai aktivitas dan kegiatan menarik yang berlangsung di kawasan Al-Amin Science Techno Park.",
     content: `
 Medan, 14 Februari 2026 — Universitas Pembangunan Panca Budi (UNPAB) menandai langkah strategis dalam penguatan ekosistem riset dan inovasi melalui peresmian penandatanganan prasasti pengembangan Science Techno Park Al-Amin yang berlokasi di kawasan Gelugur Rimbun, Sabtu (14/2).
 
@@ -27,30 +27,55 @@ Melalui peresmian ini, UNPAB semakin memperkuat posisinya sebagai perguruan ting
     image: "/images/berita/berita-01.jpeg",
   },
   {
-    id: "belajar-dan-mengenal-lingkungan",
+    id: "detail-berita-2",
     category: "EDUKASI",
     date: "Informasi edukasi",
-    title: "Belajar dan Mengenal Lingkungan Sekitar",
+    title:
+      "Bupati Deli Serdang Tinjau Al-Amin Science Techno Park UNPAB | Dorong Kolaborasi Pengembangan Kawasan Hijau",
     description: "Mengenal ilmu pengetahuan, pertanian, peternakan, dan lingkungan.",
     content: `
-Kawasan ini menjadi salah satu tempat untuk belajar mengenai lingkungan, pertanian, peternakan, dan ilmu pengetahuan.
+Deli Serdang, 24 April 2026 — Bupati Deli Serdang melakukan kunjungan ke Kawasan Al-Amin Science Techno Park (STP) Universitas Pembangunan Panca Budi (UNPAB) yang berlokasi di Desa Sampe Cita, Glugur Rimbun, Kecamatan Kutalimbaru, Jumat (24/4). Kunjungan ini merupakan bagian dari program “Bupati Bekerja Bertemu Rakyat” atau “Berjemur”, yang menjadi agenda rutin pemerintah daerah untuk meninjau langsung kondisi wilayah sekaligus menyerap aspirasi masyarakat di tingkat kecamatan.
 
-Pengunjung dapat memperoleh pengalaman edukasi melalui pengenalan berbagai fasilitas dan aktivitas yang tersedia.
+Kehadiran Bupati di kawasan tersebut menjadi tindak lanjut dari koordinasi sebelumnya antara Camat Kutalimbaru, Antonius Ginting, dengan Rektor Bidang Aset dan Sistem Informasi UNPAB, Assoc. Prof. Dr. Cut Nuraini, S.T., M.T. Pertemuan awal tersebut membahas peluang kerja sama dalam pengembangan taman kecamatan serta budidaya tanaman hortikultura dengan memanfaatkan potensi lahan di kawasan Al-Amin Science Techno Park.
+
+Dalam diskusi yang berlangsung di lokasi, Pemerintah Kabupaten Deli Serdang menyampaikan ketertarikan untuk menjalin kemitraan strategis bersama UNPAB. Kerja sama ini difokuskan pada pengadaan taman kecamatan serta pengembangan kawasan hortikultura yang diharapkan mampu meningkatkan kualitas lingkungan sekaligus memberikan nilai ekonomi bagi masyarakat.
+
+Pihak UNPAB menyambut positif rencana tersebut dan menyatakan kesiapan untuk berperan sebagai penyedia lahan. Sementara itu, Pemerintah Kabupaten Deli Serdang direncanakan akan mengambil peran dalam pembangunan dan pengembangan fasilitas kawasan.
+
+Kegiatan ini juga menjadi momentum penting dalam memperkuat sinergi antara pemerintah daerah dan perguruan tinggi. Kolaborasi ini diharapkan dapat mendorong pemanfaatan lahan produktif, pengembangan ruang terbuka hijau, edukasi lingkungan, serta optimalisasi fungsi Science Techno Park sebagai pusat riset, inovasi, pembelajaran, dan pemberdayaan masyarakat.
+
+Turut hadir dalam kegiatan tersebut Kepala Pusat Riset, Inovasi, dan Kerja Sama UNPAB, Dr. Hasrul Azwar Hasibuan, S.E., M.M. Ke depan, rencana kerja sama ini akan ditindaklanjuti melalui penyusunan Perjanjian Kerja Sama (PKS) antara UNPAB dan Pemerintah Kabupaten Deli Serdang.
+
+Melalui kolaborasi ini, Universitas Pembangunan Panca Budi kembali menegaskan komitmennya dalam mendukung pembangunan daerah yang berkelanjutan, sekaligus mengembangkan Science Techno Park Al-Amin sebagai pusat inovasi yang memberikan dampak nyata bagi masyarakat luas.
     `,
-    image: "/images/berita/berita-02.jpg",
+    image: "/images/berita/berita-02.jpeg",
   },
   {
-    id: "mengenal-fasilitas-kawasan",
+    id: "detail-berita-3",
     category: "INFORMASI",
-    date: "Informasi kawasan",
-    title: "Mengenal Lebih Dekat Fasilitas Kawasan",
+    date: "Berita Terbaru",
+    title: "Kutalimbaru Disiapkan Menjadi Pusat Inovasi Teknologi di Deli Serdang",
     description: "Informasi mengenai fasilitas dan potensi yang tersedia di kawasan.",
     content: `
-AL AMIN Science Techno Park memiliki berbagai fasilitas yang mendukung kegiatan edukasi, rekreasi, pertanian, peternakan, dan pengembangan kawasan.
+Pemerintah Kabupaten Deli Serdang memperkuat kolaborasi di bidang pendidikan, penelitian, dan pengabdian kepada masyarakat melalui penandatanganan nota kesepahaman dengan Universitas Pembangunan Panca Budi (UNPAB). Kerja sama tersebut dilakukan dalam rangkaian penutupan PKKMB UNPAB Tahun 2025 di Jalan Berdikari, Dusun III Buluh Nipes, Desa Sampe Cita, Kecamatan Kutalimbaru, Sabtu (14/2/2026).
 
-Setiap zona memiliki fungsi dan daya tarik tersendiri yang dapat dijelajahi oleh pengunjung.
+MoU ditandatangani oleh Bupati Deli Serdang, dr H Asri Ludin Tambunan, yang diwakili Staf Ahli Bidang Kemasyarakatan dan SDM, dr Hanip Fahri, dengan jajaran pimpinan UNPAB. Pemerintah daerah menilai UNPAB sebagai mitra strategis untuk memperkuat pembangunan, terutama dalam peningkatan kualitas pendidikan dan pengembangan sumber daya manusia.
+
+Dalam sambutannya, Staf Ahli menegaskan bahwa Pemkab Deli Serdang memiliki visi untuk mewujudkan kabupaten yang sehat secara fisik, mental, pelayanan publik, ekonomi, dan lingkungan. Ia mengatakan pembangunan pendidikan menjadi prioritas penting, selain perbaikan infrastruktur di berbagai kecamatan.
+
+“Kami sangat mengharapkan dukungan seluruh stakeholder. Pendidikan menjadi fokus utama. Sarana dan prasarana sekolah terus dibenahi agar anak-anak terbiasa hidup bersih dan sehat,” ujarnya.
+
+Ia juga menekankan perlunya menciptakan generasi muda yang lebih kuat, cerdas, dan mampu menghadapi tantangan masa depan. Karena itu, kerja sama dengan UNPAB diharapkan memperkokoh sinergi dalam pengembangan inovasi teknologi dan peningkatan kesejahteraan masyarakat.
+
+Rangkaian acara dilanjutkan dengan peletakan batu pertama pembangunan Al Amin Science Techno Park UNPAB. Rektor Bidang Aset dan Sistem Informasi UNPAB, Assoc Prof Dr Cut Nuraini, mengatakan kawasan tersebut dirancang sebagai pusat penelitian dan pengembangan yang terintegrasi, terutama di sektor pertanian dan peternakan.
+
+“Science Techno Park ini akan menjadi pusat inovasi teknologi. Sudah dibangun guest house untuk mahasiswa melakukan penelitian. Selanjutnya akan dibangun kandang untuk riset peternakan, area penelitian pertanian, dan penanaman pohon sebagai batas kawasan sesuai master plan,” jelasnya.
+
+Pembangunan Science Techno Park di Kutalimbaru diharapkan menjadi motor penggerak riset terapan, inovasi lokal, dan hilirisasi produk berbasis teknologi. Pemkab Deli Serdang menilai keberadaan pusat riset tersebut dapat mendorong pertumbuhan ekonomi, membuka lapangan kerja, dan memperkuat ekosistem pendidikan di wilayah tersebut.
+
+Acara tersebut turut dihadiri Ketua Dewan Yayasan, Prof Dr H Kadirun Yahya, bersama Hj Sri Hayati; Rektor UNPAB, Dr H Muhammad Isa Indrawan, serta civitas akademika UNPAB. (Redaksi)
     `,
-    image: "/images/berita/berita-03.jpg",
+    image: "/images/berita/berita-03.jpeg",
   },
 ];
 
@@ -144,7 +169,7 @@ function DetailBerita() {
               <h2 className="mt-2 text-xl font-bold text-primary">Berita Resmi Al-Amin</h2>
             </div>
 
-            <div className="whitespace-pre-line text-base leading-8 text-text md:text-lg md:leading-9">
+            <div className="whitespace-pre-line text-justify text-base leading-8 text-text md:text-lg md:leading-9">
               {berita.content.trim()}
             </div>
           </article>

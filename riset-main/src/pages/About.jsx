@@ -35,29 +35,67 @@ function About() {
     <main className="min-h-screen bg-background">
       <Navbar />
 
-      {/* HERO */}
-      <section className="mx-auto w-full max-w-[1440px] px-6 pt-0 pb-14 lg:px-16">
-        <div className="relative overflow-hidden rounded-2xl bg-primary px-7 py-14 md:px-12 md:py-20 lg:px-16">
-          {/* DEKORASI */}
-          <div className="pointer-events-none absolute -right-20 -top-28 h-80 w-80 rounded-full border border-white/10" />
-          <div className="pointer-events-none absolute -right-5 -top-12 h-56 w-56 rounded-full border border-white/10" />
+      
+{/* HERO */}
+<section className="mx-auto w-full max-w-[1440px] px-6 pb-14 pt-0 lg:px-16">
+  <div className="relative isolate overflow-hidden rounded-2xl bg-primary px-7 py-14 md:px-12 md:py-20 lg:px-16">
 
-          <div className="relative z-10 max-w-3xl">
-            <p className="mb-5 text-xs font-bold tracking-[0.2em] text-accent sm:text-sm">
-              MENGENAL AL-AMIN
-            </p>
+    {/* KONTEN HERO */}
+    <div className="relative z-20 max-w-3xl">
+      <p className="mb-5 text-xs font-bold tracking-[0.2em] text-accent sm:text-sm">
+        MENGENAL AL-AMIN
+      </p>
 
-            <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-              Mengenal Kawasan Pengembangan Al-Amin Science Techo Park 
-            </h1>
+      <h1 className="text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
+        Mengenal Kawasan Pengembangan Al-Amin Science Techno Park
+      </h1>
 
-            <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/75 md:text-lg">
-              Mengenal lebih dekat kawasan peternakan modern melalui
-              visualisai digital yang informatif dan interaktif 
-            </p>
-          </div>
-        </div>
-      </section>
+      <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/75 md:text-lg">
+        Mengenal lebih dekat kawasan peternakan modern melalui
+        visualisasi digital yang informatif dan interaktif.
+      </p>
+    </div>
+
+    {/* DEKORASI GEOMETRIS */}
+    <div className="pointer-events-none absolute inset-0 overflow-hidden">
+
+      {/* BIDANG DIAGONAL */}
+      <div className="absolute -right-20 -top-20 h-[550px] w-64 rotate-[35deg] border-x-2 border-accent/40 bg-white/[0.03] md:right-20 md:h-[700px] md:w-80" />
+
+      {/* BIDANG BERLIAN */}
+      <div className="absolute right-20 top-20 h-64 w-64 rotate-45 border-2 border-accent/40 bg-accent/[0.05] md:right-40 md:top-24 md:h-80 md:w-80" />
+
+      {/* BERLIAN KEDUA */}
+      <div className="absolute right-32 top-32 h-40 w-40 rotate-45 border border-white/20 md:right-56 md:top-36 md:h-56 md:w-56" />
+
+      {/* POLA GARIS KISI */}
+      <div
+        className="absolute bottom-0 right-0 h-64 w-72 opacity-30 md:h-80 md:w-96"
+        style={{
+          backgroundImage:
+            "linear-gradient(rgba(197,164,109,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(197,164,109,0.5) 1px, transparent 1px)",
+          backgroundSize: "32px 32px",
+          maskImage: "linear-gradient(to top left, black, transparent 85%)",
+        }}
+      />
+
+      {/* AKSEN CAHAYA */}
+      <div className="absolute right-20 top-20 h-40 w-40 rounded-full bg-accent/15 blur-3xl md:right-52 md:top-28 md:h-56 md:w-56" />
+
+      {/* GARIS DIAGONAL */}
+      <div className="absolute bottom-16 right-16 h-[2px] w-64 rotate-[-35deg] bg-accent/50 md:right-32 md:w-96" />
+
+      {/* AKSEN TITIK */}
+      <div className="absolute right-16 top-16 h-3 w-3 rounded-full bg-accent shadow-[0_0_20px_rgba(197,164,109,0.8)] md:right-44 md:top-20" />
+
+    </div>
+
+    {/* OVERLAY */}
+    <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary via-primary/95 to-primary/20" />
+
+  </div>
+</section>
+
 
       {/* TENTANG AL-AMIN */}
       <section className="mx-auto w-full max-w-[1440px] px-6 pt-4 pb-12 lg:px-16 lg:pt-6 lg:pb-16">

@@ -5,7 +5,7 @@ import Footer from "../components/Footer";
 
 const news = [
   {
-    id: "aktivitas-dan-kegiatan",
+    id: "detail-berita-1",
     category: "KEGIATAN",
     date: "Berita terbaru",
     title: "UNPAB Resmikan dan Lakukan Peletakan Batu Pertama Science Techno Park Al-Amin",
@@ -19,30 +19,33 @@ Melalui berbagai kegiatan, pengunjung dapat mengenal lebih dekat potensi kawasan
     image: "/images/berita/berita-01.jpeg",
   },
   {
-    id: "belajar-dan-mengenal-lingkungan",
+    id: "detail-berita-2",
     category: "EDUKASI",
     date: "Informasi edukasi",
-    title: "Belajar dan Mengenal Lingkungan Sekitar",
-    description: "Mengenal ilmu pengetahuan, pertanian, peternakan, dan lingkungan.",
+    title:
+      "Bupati Deli Serdang Tinjau Al-Amin Science Techno Park UNPAB | Dorong Kolaborasi Pengembangan Kawasan Hijau",
+    description:
+      "Kunjungan Bupati Deli Serdang menjadi langkah strategis dalam memperkuat sinergi antara pemerintah daerah dan Universitas Pembangunan Panca Budi untuk mendorong pengembangan kawasan hijau yang inovatif, produktif, dan berkelanjutan.",
     content: `
 Kawasan ini menjadi salah satu tempat untuk belajar mengenai lingkungan, pertanian, peternakan, dan ilmu pengetahuan.
 
 Pengunjung dapat memperoleh pengalaman edukasi melalui pengenalan berbagai fasilitas dan aktivitas yang tersedia.
     `,
-    image: "/images/berita/berita-02.jpg",
+    image: "/images/berita/berita-02.jpeg",
   },
   {
-    id: "mengenal-fasilitas-kawasan",
+    id: "detail-berita-3",
     category: "INFORMASI",
     date: "Informasi kawasan",
-    title: "Mengenal Lebih Dekat Fasilitas Kawasan",
-    description: "Informasi mengenai fasilitas dan potensi yang tersedia di kawasan.",
+    title: "Kutalimbaru Disiapkan Menjadi Pusat Inovasi Teknologi di Deli Serdang",
+    description:
+      "Kutalimbaru diproyeksikan menjadi kawasan strategis pengembangan inovasi dan teknologi di Kabupaten Deli Serdang melalui pemanfaatan potensi daerah, kolaborasi lintas sektor, serta pengembangan Al-Amin Science Techno Park sebagai pusat edukasi, penelitian, dan penerapan teknologi berkelanjutan.",
     content: `
 AL AMIN Science Techno Park memiliki berbagai fasilitas yang mendukung kegiatan edukasi, rekreasi, pertanian, peternakan, dan pengembangan kawasan.
 
 Setiap zona memiliki fungsi dan daya tarik tersendiri yang dapat dijelajahi oleh pengunjung.
     `,
-    image: "/images/berita/berita-03.jpg",
+    image: "/images/berita/berita-03.jpeg",
   },
 ];
 
@@ -91,7 +94,7 @@ ${form.pesan}
             <p className="mb-4 text-xs font-bold tracking-[0.2em] text-accent">BERITA & INFORMASI AL-AMIN</p>
 
             <h1 className="text-3xl font-bold leading-tight text-white md:text-5xl">
-              Stay Connected with Our Latest Updets
+              Tetap Terhubung Dengan Informasi Kami
             </h1>
 
             <p className="mt-5 max-w-2xl text-sm leading-7 text-white/75 md:text-base">
@@ -145,7 +148,7 @@ ${form.pesan}
 
                 <h3 className="text-xl font-bold leading-snug text-primary">{item.title}</h3>
 
-                <p className="mt-3 text-sm leading-7 text-muted">{item.description}</p>
+                <p className="mt-3 text-left md:text-justify text-sm leading-7 text-muted">{item.description}</p>
 
                 <div className="mt-6 flex justify-center">
                   <Link
