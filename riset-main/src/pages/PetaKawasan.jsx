@@ -65,7 +65,7 @@ const zones = [
     id: 4,
     name: "Peternakan Sapi, Ayam & Kambing",
     category: "Peternakan",
-    image: "/images/kawasan/zona-04.jpg",
+    image: "/images/kawasan/zona-04.jpeg",
     area: "27.050 m²",
     sections: [
       {
