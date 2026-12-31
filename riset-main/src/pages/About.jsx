@@ -122,7 +122,7 @@ function About() {
           {/* GAMBAR TENTANG AL-AMIN */}
           <div className="relative min-h-[300px] overflow-hidden rounded-2xl bg-surface md:min-h-[400px]">
             <img
-              src="/public/images/about/about-STP.webp"
+              src="/images/about/about-STP.webp"
               alt="Kawasan AL AMIN Science Techno Park"
               className="absolute inset-0 h-full w-full object-cover"
               onError={(e) => {
